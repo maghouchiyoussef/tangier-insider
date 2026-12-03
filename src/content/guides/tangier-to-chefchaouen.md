@@ -6,7 +6,7 @@ draft: true
 ---
 
 <!-- DRAFT. Taxi prices and times: local experience (December 2026).
-     TODO before publishing: day trip or overnight? local tips; photos (own or Pexels); CTM times/prices from ctm.ma if possible. -->
+     TODO before publishing: local tips; photos (own or Pexels); CTM times/prices from ctm.ma if possible. -->
 
 Chefchaouen, the famous blue town in the Rif mountains, is one of the most popular trips from Tangier. There is no train, so you go by road: a shared grand taxi or the CTM bus.
 
@@ -57,7 +57,7 @@ An old mosque on the hill above town, reached by a path from Ras el Maa. The vie
 
 ## Day trip or overnight?
 
-<!-- TODO: local advice -->
+**Stay at least one night.** A day trip is possible, but with around 3 hours on the road (there and back) you only get a few hours in town, and you miss the best part: Chefchaouen has a special charm **in the evening**, when the day visitors have left and the blue lanes go quiet and lit up.
 
 ## More from Tangier
 
