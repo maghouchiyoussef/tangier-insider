@@ -63,6 +63,9 @@ An old mosque on the hill above town, reached by a path from Ras el Maa. The vie
 
 The best months for Chefchaouen are **April, May and June**, and **September, October and November**.
 
+- **Summer (July and August):** hot and very crowded, with many visitors from inside Morocco as well as foreign tourists. Book your transport and room early.
+- **Winter (December to March):** rain, sometimes **snow** in the mountains, and the road can occasionally be **cut off**. Check the weather and the road before you go.
+
 ## More from Tangier
 
 Before you leave Tangier, see [things to do in Tangier](/things-to-do-in-tangier/) and our [one-day itinerary](/tangier-in-one-day/).
