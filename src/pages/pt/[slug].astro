@@ -1,0 +1,11 @@
+---
+import LocalGuide from '../../views/LocalGuide.astro';
+import { publishedIn } from '../../data/guides';
+
+export async function getStaticPaths() {
+  const guides = [...(await publishedIn('pt')).values()];
+  return guides.map((guide) => ({ params: { slug: guide.id }, props: { guide } }));
+}
+const { guide } = Astro.props;
+---
+<LocalGuide lang="pt" guide={guide} />

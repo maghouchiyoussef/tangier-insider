@@ -5,7 +5,7 @@
 // If the API is unreachable, the widget simply doesn't render.
 
 import { getWeather } from '../data/weather';
-interface Props { lang?: 'en' | 'es' }
+interface Props { lang?: 'en' | 'es' | 'fr' | 'pt' }
 const { lang = 'en' } = Astro.props;
 
 const ICONS: [string, string][] = [
@@ -16,6 +16,16 @@ const LABELS_ES: [string, string][] = [
   ['thunder', 'Tormentas'], ['snow', 'Nieve'], ['sleet', 'Aguanieve'], ['heavyrain', 'Lluvia fuerte'],
   ['lightrain', 'Lluvia débil'], ['rain', 'Lluvia'], ['fog', 'Niebla'], ['partlycloudy', 'Parcialmente nublado'],
   ['fair', 'Mayormente soleado'], ['cloudy', 'Nublado'], ['clearsky', 'Soleado'],
+];
+const LABELS_FR: [string, string][] = [
+  ['thunder', 'Orages'], ['snow', 'Neige'], ['sleet', 'Neige fondue'], ['heavyrain', 'Forte pluie'],
+  ['lightrain', 'Pluie faible'], ['rain', 'Pluie'], ['fog', 'Brouillard'], ['partlycloudy', 'Partiellement nuageux'],
+  ['fair', 'Plutôt ensoleillé'], ['cloudy', 'Nuageux'], ['clearsky', 'Ensoleillé'],
+];
+const LABELS_PT: [string, string][] = [
+  ['thunder', 'Trovoada'], ['snow', 'Neve'], ['sleet', 'Granizo'], ['heavyrain', 'Chuva forte'],
+  ['lightrain', 'Chuva fraca'], ['rain', 'Chuva'], ['fog', 'Nevoeiro'], ['partlycloudy', 'Parcialmente nublado'],
+  ['fair', 'Pouco nublado'], ['cloudy', 'Nublado'], ['clearsky', 'Céu limpo'],
 ];
 const LABELS: [string, string][] = [
   ['thunder', 'Thunderstorms'], ['snow', 'Snow'], ['sleet', 'Sleet'], ['heavyrain', 'Heavy rain'],
@@ -35,11 +45,13 @@ const hour = weather
   : '';
 const isNight = weather?.symbol.includes('night');
 const icon = weather ? (isNight && weather.symbol.startsWith('clearsky') ? '🌙' : pick(ICONS, weather.symbol, '🌡️')) : '';
-const label = weather ? pick(lang === 'es' ? LABELS_ES : LABELS, weather.symbol, '') : '';
-const city = lang === 'es' ? 'Tánger' : 'Tangier';
+const labelSets = { en: LABELS, es: LABELS_ES, fr: LABELS_FR, pt: LABELS_PT };
+const cities = { en: 'Tangier', es: 'Tánger', fr: 'Tanger', pt: 'Tânger' };
+const label = weather ? pick(labelSets[lang], weather.symbol, '') : '';
+const city = cities[lang];
 ---
 {weather && (
-  <div class="weather" title={lang === 'es' ? `Tiempo en Tánger a las ${hour} (hora local). Datos: MET Norway` : `Weather in Tangier at ${hour} (local time). Data: MET Norway`}>
+  <div class="weather" title={`${city} · ${hour} · MET Norway`}>
     <span class="weather-icon" aria-hidden="true">{icon}</span>
     <span class="weather-temp">{weather.temp}°C</span>
     <span class="weather-label">{city}{label ? ` · ${label}` : ''}</span>

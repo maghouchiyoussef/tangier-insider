@@ -15,9 +15,9 @@ const guides = defineCollection({
   }),
 });
 
-// Spanish translations. `en` is the id of the English guide it translates.
-const guidesEs = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/guides-es' }),
+// Translations. `en` is the id of the English guide each file translates.
+const translated = (folder: string) => defineCollection({
+  loader: glob({ pattern: '**/*.md', base: `./src/content/${folder}` }),
   schema: z.object({
     title: z.string(),
     description: z.string(),
@@ -27,4 +27,9 @@ const guidesEs = defineCollection({
   }),
 });
 
-export const collections = { guides, guidesEs };
+export const collections = {
+  guides,
+  guidesEs: translated('guides-es'),
+  guidesFr: translated('guides-fr'),
+  guidesPt: translated('guides-pt'),
+};

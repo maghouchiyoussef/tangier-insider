@@ -2,7 +2,8 @@
 import '../styles/global.css';
 import { getCollection } from 'astro:content';
 import Weather from '../components/Weather.astro';
-import { ui, navOrder, esSlug, type Lang } from '../data/i18n';
+import { ui, navOrder, slugs, langs, langNames, ogLocales, type Lang } from '../data/i18n';
+import { publishedIn } from '../data/guides';
 import { ADSENSE_CLIENT } from '../data/ads';
 
 interface Props {
@@ -26,13 +27,13 @@ const year = new Date().getFullYear();
 
 // Only published guides appear in the menu, so no link ever points to a missing page.
 const enPublished = (await getCollection('guides', ({ data }) => !data.draft)).map((g) => g.id);
-const esPublished = (await getCollection('guidesEs', ({ data }) => !data.draft)).map((g) => g.id);
+const localPublished = lang === 'en' ? null : await publishedIn(lang);
 const navItems = navOrder
-  .filter((id) => (lang === 'en' ? enPublished.includes(id) : esPublished.includes(esSlug[id])))
-  .map((id) => ({ href: lang === 'en' ? `/${id}/` : `/es/${esSlug[id]}/`, label: t.nav[id] }));
+  .filter((id) => (lang === 'en' ? enPublished.includes(id) : localPublished!.has(id)))
+  .map((id) => ({ href: lang === 'en' ? `/${id}/` : `/${lang}/${slugs[lang][id]}/`, label: t.nav[id] }));
 
-const other: Lang = lang === 'en' ? 'es' : 'en';
-const otherHref = alternates[other] ?? ui[other].home;
+// Language switcher: same page in each language when it exists, otherwise that language's home page.
+const switcher = langs.map((l) => ({ lang: l, href: alternates[l] ?? ui[l].home, current: l === lang }));
 // Legal pages exist in English only for now.
 const legal = (p: string) => `/${p}/`;
 ---
@@ -50,7 +51,7 @@ const legal = (p: string) => `/${p}/`;
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Tangier Insider" />
-    <meta property="og:locale" content={lang === 'es' ? 'es_ES' : 'en_GB'} />
+    <meta property="og:locale" content={ogLocales[lang]} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
@@ -70,10 +71,12 @@ const legal = (p: string) => `/${p}/`;
           <span class="brand-text">Tangier <em>Insider</em></span>
         </a>
         <Weather lang={lang} />
-        <a class="lang-switch" href={otherHref} hreflang={other} lang={other}>
-          {other === 'es' ? 'Español' : 'English'}
-        </a>
-        <nav class="site-nav" aria-label={lang === 'es' ? 'Menú principal' : 'Main'}>
+        <nav class="lang-switch" aria-label="Language">
+          {switcher.map((s) => (
+            <a href={s.href} hreflang={s.lang} lang={s.lang} title={langNames[s.lang]} aria-current={s.current ? 'true' : undefined}>{s.lang.toUpperCase()}</a>
+          ))}
+        </nav>
+        <nav class="site-nav" aria-label={t.menuLabel}>
           {navItems.map((item) => <a href={item.href} aria-current={Astro.url.pathname === item.href ? 'page' : undefined}>{item.label}</a>)}
         </nav>
       </div>
