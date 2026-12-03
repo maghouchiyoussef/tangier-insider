@@ -1,0 +1,134 @@
+---
+import Base from '../../layouts/Base.astro';
+import { lessons, quizFor, type Lesson } from '../../data/darija-course';
+
+export function getStaticPaths() {
+  return lessons.map((lesson, index) => ({ params: { lesson: lesson.id }, props: { lesson, index } }));
+}
+
+const { lesson, index } = Astro.props as { lesson: Lesson; index: number };
+const quiz = quizFor(lesson, index);
+const prev = lessons[index - 1];
+const next = lessons[index + 1];
+---
+<Base
+  title={`Learn Darija, lesson ${index + 1}: ${lesson.title}`}
+  description={`Darija lesson ${index + 1} for travelers to Tangier: ${lesson.goal} Flashcards and a short quiz.`}
+  ogImage="moroccan-mint-tea"
+>
+  <header class="guide-head lesson-head" slot="wide" style="--accent: #2f6b4f">
+    <div class="guide-head-inner">
+      <div class="guide-head-text">
+        <p class="kicker"><a href="/learn-darija/">Learn Darija</a> · Lesson {index + 1} of {lessons.length}</p>
+        <h1>{lesson.title}</h1>
+        <p class="guide-head-meta">{lesson.goal}</p>
+      </div>
+    </div>
+    <div class="zellige" aria-hidden="true"></div>
+  </header>
+
+  <section class="lesson" data-lesson={lesson.id}>
+    <h2>1. Learn the words</h2>
+    <p class="meta">Tap a card to see the Darija.</p>
+    <div class="flashcards">
+      {lesson.words.map((w) => (
+        <button type="button" class="flashcard" aria-pressed="false">
+          <span class="fc-front">{w.en}</span>
+          <span class="fc-back">
+            <strong>{w.darija}</strong>
+            {w.say && <em>{w.say}</em>}
+          </span>
+        </button>
+      ))}
+    </div>
+
+    {lesson.tip && <p class="note">💡 {lesson.tip}</p>}
+
+    <h2>2. Quick quiz</h2>
+    <p class="meta">How do you say it in Darija?</p>
+    <form class="quiz" onsubmit="return false">
+      {quiz.map((q, qi) => (
+        <fieldset class="quiz-q" data-answer={q.answer}>
+          <legend>{qi + 1}. {q.question}</legend>
+          {q.options.map((o) => (
+            <label class="quiz-opt">
+              <input type="radio" name={q.id} value={o} />
+              <span>{o}</span>
+            </label>
+          ))}
+          <p class="quiz-feedback" aria-live="polite"></p>
+        </fieldset>
+      ))}
+    </form>
+
+    <div class="quiz-result" aria-live="polite" hidden>
+      <p class="js-score"></p>
+      <button type="button" class="btn js-retry">Try again</button>
+    </div>
+
+    <nav class="lesson-nav" aria-label="Lessons">
+      {prev ? <a href={`/learn-darija/${prev.id}/`}>← {prev.title}</a> : <a href="/learn-darija/">← All lessons</a>}
+      {next ? <a class="btn" href={`/learn-darija/${next.id}/`}>Next: {next.title} →</a> : <a class="btn" href="/learn-darija/">Finish the course ✓</a>}
+    </nav>
+  </section>
+
+  <script>
+    const root = document.querySelector<HTMLElement>('.lesson');
+    if (root) {
+      const lessonId = root.dataset.lesson!;
+
+      // Flashcards: tap to flip.
+      root.querySelectorAll<HTMLButtonElement>('.flashcard').forEach((card) => {
+        card.addEventListener('click', () => {
+          const flipped = card.classList.toggle('is-flipped');
+          card.setAttribute('aria-pressed', String(flipped));
+        });
+      });
+
+      // Quiz: instant feedback, score when every question is answered.
+      const questions = [...root.querySelectorAll<HTMLFieldSetElement>('.quiz-q')];
+      const result = root.querySelector<HTMLElement>('.quiz-result')!;
+      const scoreEl = root.querySelector<HTMLElement>('.js-score')!;
+      const markDone = () => {
+        try {
+          const done: string[] = JSON.parse(localStorage.getItem('ti-darija-done') || '[]');
+          if (!done.includes(lessonId)) localStorage.setItem('ti-darija-done', JSON.stringify([...done, lessonId]));
+        } catch { /* storage unavailable: progress just isn't saved */ }
+      };
+      const update = () => {
+        const answered = questions.filter((q) => q.dataset.picked);
+        if (answered.length < questions.length) return;
+        const right = questions.filter((q) => q.dataset.picked === q.dataset.answer).length;
+        result.hidden = false;
+        if (right === questions.length) {
+          scoreEl.textContent = `🎉 ${right}/${questions.length}. Mzyan bzaf! Lesson complete.`;
+          markDone();
+        } else {
+          scoreEl.textContent = `${right}/${questions.length}. Get them all right to complete the lesson.`;
+        }
+      };
+      questions.forEach((q) => {
+        q.querySelectorAll<HTMLInputElement>('input').forEach((input) => {
+          input.addEventListener('change', () => {
+            q.dataset.picked = input.value;
+            const ok = input.value === q.dataset.answer;
+            q.classList.toggle('is-right', ok);
+            q.classList.toggle('is-wrong', !ok);
+            q.querySelector('.quiz-feedback')!.textContent = ok ? '✓ Correct' : `✗ It's "${q.dataset.answer}"`;
+            update();
+          });
+        });
+      });
+      root.querySelector('.js-retry')?.addEventListener('click', () => {
+        questions.forEach((q) => {
+          delete q.dataset.picked;
+          q.classList.remove('is-right', 'is-wrong');
+          q.querySelectorAll<HTMLInputElement>('input').forEach((i) => (i.checked = false));
+          q.querySelector('.quiz-feedback')!.textContent = '';
+        });
+        result.hidden = true;
+        questions[0]?.querySelector('input')?.focus();
+      });
+    }
+  </script>
+</Base>

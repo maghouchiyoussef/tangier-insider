@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import Collage from '../../components/Collage.astro';
+import { lessons } from '../../data/darija-course';
+---
+<Base
+  title="Learn Darija: a free mini-course for travelers"
+  description="Learn basic Moroccan Arabic (Darija) for your trip to Tangier in 6 short lessons, with flashcards, quizzes and your progress saved. Written by a native speaker."
+  ogImage="moroccan-mint-tea"
+>
+  <header class="guide-head" slot="wide" style="--accent: #2f6b4f">
+    <div class="guide-head-inner">
+      <div class="guide-head-text">
+        <p class="kicker">Free mini-course</p>
+        <h1>Learn Darija for your trip</h1>
+        <p class="guide-head-meta">6 short lessons · flashcards and quizzes · checked by a native speaker from Tangier</p>
+      </div>
+      <Collage photos={['moroccan-mint-tea', 'petit-socco-night', 'tangier-medina-street']} eager />
+    </div>
+    <div class="zellige" aria-hidden="true"></div>
+  </header>
+
+  <div class="course-progress" data-total={lessons.length}>
+    <div class="course-progress-text"><strong class="js-done">0</strong> of {lessons.length} lessons done</div>
+    <div class="bar"><span class="js-bar"></span></div>
+  </div>
+
+  <ol class="lesson-list">
+    {lessons.map((l, i) => (
+      <li>
+        <a class="lesson-item" href={`/learn-darija/${l.id}/`} data-lesson={l.id}>
+          <span class="lesson-num">{i + 1}</span>
+          <span class="lesson-body">
+            <strong>{l.title}</strong>
+            <span>{l.goal} · {l.words.length} words</span>
+          </span>
+          <span class="lesson-check" aria-hidden="true">✓</span>
+        </a>
+      </li>
+    ))}
+  </ol>
+
+  <p class="meta">Your progress is saved only in this browser. Want the full word list on one page? See <a href="/darija-for-travelers/">Darija for travelers</a>.</p>
+
+  <script>
+    let done: string[] = [];
+    try { done = JSON.parse(localStorage.getItem('ti-darija-done') || '[]'); } catch { done = []; }
+    const total = Number(document.querySelector<HTMLElement>('.course-progress')?.dataset.total || 0);
+    const count = document.querySelectorAll<HTMLElement>('[data-lesson]').length;
+    document.querySelectorAll<HTMLElement>('[data-lesson]').forEach((el) => {
+      if (done.includes(el.dataset.lesson!)) el.classList.add('is-done');
+    });
+    const n = done.filter((id) => document.querySelector(`[data-lesson="${id}"]`)).length;
+    const doneEl = document.querySelector('.js-done');
+    if (doneEl) doneEl.textContent = String(n);
+    const bar = document.querySelector<HTMLElement>('.js-bar');
+    if (bar) bar.style.width = `${Math.round((n / (total || count || 1)) * 100)}%`;
+  </script>
+</Base>

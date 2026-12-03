@@ -8,6 +8,8 @@ draft: false
 
 Darija is the Arabic spoken every day in Morocco. It is quite different from the Arabic taught in schools, and it mixes in words from French and Spanish, especially in the north. You don't need much: a few words go a long way, and people in Tangier really appreciate the effort.
 
+<div class="note">🎓 <strong>Prefer to practise?</strong> Try our free <a href="/learn-darija/">Learn Darija mini-course</a>: 6 short lessons with flashcards and quizzes.</div>
+
 ## Greetings and basics
 
 <div class="table-scroll">

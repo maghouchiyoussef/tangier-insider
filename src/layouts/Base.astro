@@ -3,6 +3,7 @@ import '../styles/global.css';
 import { getCollection } from 'astro:content';
 import Weather from '../components/Weather.astro';
 import { ui, navOrder, esSlug, type Lang } from '../data/i18n';
+import { ADSENSE_CLIENT } from '../data/ads';
 
 interface Props {
   title: string;
@@ -56,6 +57,10 @@ const legal = (p: string) => `/${p}/`;
     {ogImage && <meta property="og:image" content={ogImage} />}
     <meta name="twitter:card" content={ogImage ? "summary_large_image" : "summary"} />
     {updated && <meta property="article:modified_time" content={updated.toISOString()} />}
+    {ADSENSE_CLIENT && (
+      // Google Auto ads. The consent message for EU/UK visitors is managed in AdSense (Privacy & messaging).
+      <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>
+    )}
   </head>
   <body>
     <header class="site-header">
