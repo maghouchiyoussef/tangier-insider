@@ -17,8 +17,7 @@ export const slugs: Record<OtherLang, Record<string, string>> = {
     'is-tangier-safe': 'es-seguro-tanger',
     'tangier-train-al-boraq': 'tren-al-boraq-tanger',
     'darija-for-travelers': 'darija-para-viajeros',
-    'tanger-med-vs-tangier-ville': 'tanger-med-o-tanger-ville',
-  },
+    'tanger-med-vs-tangier-ville': 'tanger-med-o-tanger-ville', 'tangier-to-chefchaouen':'tanger-a-chefchaouen' },
   fr: {
     'tangier-in-one-day': 'tanger-en-un-jour',
     'ferry-tarifa-tangier': 'ferry-tarifa-tanger',
@@ -26,8 +25,7 @@ export const slugs: Record<OtherLang, Record<string, string>> = {
     'is-tangier-safe': 'tanger-est-ce-sur',
     'tangier-train-al-boraq': 'train-al-boraq-tanger',
     'darija-for-travelers': 'darija-pour-voyageurs',
-    'tanger-med-vs-tangier-ville': 'tanger-med-ou-tanger-ville',
-  },
+    'tanger-med-vs-tangier-ville': 'tanger-med-ou-tanger-ville', 'tangier-to-chefchaouen':'tanger-chefchaouen' },
   pt: {
     'tangier-in-one-day': 'tanger-em-um-dia',
     'ferry-tarifa-tangier': 'ferry-tarifa-tanger',
@@ -35,8 +33,7 @@ export const slugs: Record<OtherLang, Record<string, string>> = {
     'is-tangier-safe': 'tanger-e-seguro',
     'tangier-train-al-boraq': 'comboio-al-boraq-tanger',
     'darija-for-travelers': 'darija-para-viajantes',
-    'tanger-med-vs-tangier-ville': 'tanger-med-ou-tanger-ville',
-  },
+    'tanger-med-vs-tangier-ville': 'tanger-med-ou-tanger-ville', 'tangier-to-chefchaouen':'tanger-chefchaouen' },
 };
 export const esSlug = slugs.es;
 
@@ -52,7 +49,7 @@ export const ui = {
     tags: {
       'tangier-in-one-day': 'Itinerary', 'things-to-do-in-tangier': 'Sights', 'ferry-tarifa-tangier': 'Getting here',
       'tanger-med-vs-tangier-ville': 'Getting here', 'tangier-train-al-boraq': 'Getting around',
-      'is-tangier-safe': 'Practical', 'darija-for-travelers': 'Language',
+      'is-tangier-safe': 'Practical', 'darija-for-travelers': 'Language', 'tangier-to-chefchaouen': 'Day trips',
     } as Record<string, string>,
     guideKicker: 'Tangier Insider guide',
     lastChecked: 'Last checked',
@@ -83,7 +80,7 @@ export const ui = {
     tags: {
       'tangier-in-one-day': 'Itinerario', 'things-to-do-in-tangier': 'Qué ver', 'ferry-tarifa-tangier': 'Cómo llegar',
       'tanger-med-vs-tangier-ville': 'Cómo llegar', 'tangier-train-al-boraq': 'Moverse',
-      'is-tangier-safe': 'Consejos', 'darija-for-travelers': 'Idioma',
+      'is-tangier-safe': 'Consejos', 'darija-for-travelers': 'Idioma', 'tangier-to-chefchaouen': 'Excursiones',
     } as Record<string, string>,
     guideKicker: 'Guía de Tangier Insider',
     lastChecked: 'Última revisión',
@@ -114,7 +111,7 @@ export const ui = {
     tags: {
       'tangier-in-one-day': 'Itinéraire', 'things-to-do-in-tangier': 'À voir', 'ferry-tarifa-tangier': 'Venir',
       'tanger-med-vs-tangier-ville': 'Venir', 'tangier-train-al-boraq': 'Se déplacer',
-      'is-tangier-safe': 'Conseils', 'darija-for-travelers': 'Langue',
+      'is-tangier-safe': 'Conseils', 'darija-for-travelers': 'Langue', 'tangier-to-chefchaouen': 'Excursions',
     } as Record<string, string>,
     guideKicker: 'Guide Tangier Insider',
     lastChecked: 'Dernière vérification',
@@ -145,7 +142,7 @@ export const ui = {
     tags: {
       'tangier-in-one-day': 'Roteiro', 'things-to-do-in-tangier': 'O que ver', 'ferry-tarifa-tangier': 'Como chegar',
       'tanger-med-vs-tangier-ville': 'Como chegar', 'tangier-train-al-boraq': 'Deslocações',
-      'is-tangier-safe': 'Dicas', 'darija-for-travelers': 'Língua',
+      'is-tangier-safe': 'Dicas', 'darija-for-travelers': 'Língua', 'tangier-to-chefchaouen': 'Excursões',
     } as Record<string, string>,
     guideKicker: 'Guia Tangier Insider',
     lastChecked: 'Última verificação',
