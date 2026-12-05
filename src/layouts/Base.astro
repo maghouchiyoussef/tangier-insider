@@ -5,6 +5,7 @@ import Weather from '../components/Weather.astro';
 import { ui, navOrder, slugs, langs, langNames, ogLocales, type Lang } from '../data/i18n';
 import { publishedIn } from '../data/guides';
 import { ADSENSE_CLIENT } from '../data/ads';
+import { GA_MEASUREMENT_ID, CONSENT_REGIONS } from '../data/analytics';
 
 interface Props {
   title: string;
@@ -58,6 +59,20 @@ const legal = (p: string) => `/${p}/`;
     {ogImage && <meta property="og:image" content={ogImage} />}
     <meta name="twitter:card" content={ogImage ? "summary_large_image" : "summary"} />
     {updated && <meta property="article:modified_time" content={updated.toISOString()} />}
+    {GA_MEASUREMENT_ID && (
+      // Google Analytics 4 with Consent Mode v2: denied by default in the EU/EEA, UK and Switzerland
+      // until the visitor accepts in the Google consent message.
+      <script is:inline define:vars={{ id: GA_MEASUREMENT_ID, regions: CONSENT_REGIONS }}>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        window.gtag = gtag;
+        gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', region: regions, wait_for_update: 500 });
+        gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+        gtag('js', new Date());
+        gtag('config', id);
+      </script>
+    )}
+    {GA_MEASUREMENT_ID && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>}
     {ADSENSE_CLIENT && (
       // Google Auto ads. The consent message for EU/UK visitors is managed in AdSense (Privacy & messaging).
       <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>

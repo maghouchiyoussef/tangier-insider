@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { ADSENSE_CLIENT } from '../data/ads';
+import { GA_MEASUREMENT_ID } from '../data/analytics';
 ---
 <Base title="Privacy policy" description="How Tangier Insider handles your data.">
   <h1>Privacy policy</h1>
@@ -25,6 +26,16 @@ import { ADSENSE_CLIENT } from '../data/ads';
       At the moment this site sets no advertising or analytics cookies. If we add advertising or analytics in the
       future, we will update this page and ask for your consent where the law requires it.
     </p>
+  )}
+  {GA_MEASUREMENT_ID && (
+    <>
+      <h2>Analytics</h2>
+      <p>
+        We use <strong>Google Analytics</strong> to count visits and see which pages are useful (for example pages viewed,
+        country, device and how you found the site). We do not use it to identify you. Visitors in the EU, the UK and
+        Switzerland are asked for consent first. Learn more in <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.
+      </p>
+    </>
   )}
   <p>The Learn Darija course saves your lesson progress in your own browser (local storage). It never leaves your device.</p>
   <h2>Affiliate links</h2>
