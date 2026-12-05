@@ -1,5 +1,5 @@
 ---
-title: "Darija para viajeros: las palabras de árabe marroquí que de verdad usarás"
+title: "Darija para viajeros: frases básicas de árabe marroquí"
 description: "Aprende el darija (árabe marroquí) básico que necesitas en Tánger: saludos, por favor y gracias, precios en dírhams, taxis, cafés y cómo decir que no con educación."
 updated: 2026-11-27
 en: darija-for-travelers
