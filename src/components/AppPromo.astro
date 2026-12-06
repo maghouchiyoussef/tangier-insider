@@ -1,0 +1,27 @@
+---
+// Card promoting our own Android app (Pocket Darija) on the home pages.
+// Texts come from the app's Google Play listing (pocket-darija repo, store/LISTING.md).
+import type { Lang } from '../data/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.devfoxmy.pocketdarija';
+const copy: Record<Lang, { kicker: string; text: string; cta: string; meta: string }> = {
+  en: { kicker: 'Our app', text: 'Speak Moroccan Arabic on your trip: 120+ phrases with audio, works offline.', cta: 'Get it on Google Play', meta: 'Free · Android' },
+  es: { kicker: 'Nuestra app', text: 'Habla árabe marroquí en tu viaje: más de 120 frases con audio y sin conexión.', cta: 'Disponible en Google Play', meta: 'Gratis · Android' },
+  fr: { kicker: 'Notre application', text: "Parlez l'arabe marocain en voyage : plus de 120 phrases audio, sans internet.", cta: 'Disponible sur Google Play', meta: 'Gratuite · Android' },
+  pt: { kicker: 'A nossa app', text: 'Fale árabe marroquino na viagem: mais de 120 frases com áudio, sem internet.', cta: 'Disponível no Google Play', meta: 'Grátis · Android' },
+};
+const c = copy[lang];
+---
+<section class="app-promo" aria-label="Pocket Darija">
+  <div class="app-promo-inner">
+    <img class="app-promo-icon" src="/images/pocket-darija-app-icon.webp" alt="" width="96" height="96" loading="lazy" decoding="async" />
+    <div class="app-promo-text">
+      <p class="kicker">{c.kicker}</p>
+      <h2>Pocket Darija</h2>
+      <p>{c.text}</p>
+      <p class="app-promo-meta">{c.meta}</p>
+    </div>
+    <a class="btn app-promo-btn" href={PLAY_URL} rel="noopener">{c.cta}</a>
+  </div>
+</section>

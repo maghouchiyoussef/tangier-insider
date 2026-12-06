@@ -223,3 +223,20 @@ figcaption { text-align: center; font-size: .85rem; color: var(--muted); margin-
 .quiz-result { text-align: center; background: #eaf3ee; border-radius: var(--radius); padding: 16px; margin: 18px 0; }
 .quiz-result p { font-size: 1.1rem; font-weight: 700; margin: 0 0 10px; }
 .lesson-nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 28px; }
+
+/* Our app card on the home pages (Pocket Darija) */
+.app-promo { background: var(--cream); padding: 32px 16px; }
+.app-promo-inner {
+  max-width: calc(var(--wide) - 32px); margin: 0 auto; padding: 20px 16px; display: grid; gap: 16px;
+  grid-template-columns: 72px 1fr; align-items: center;
+  background: #fff; border: 2px solid var(--sand); border-radius: 18px; box-sizing: border-box;
+}
+@media (min-width: 640px) { .app-promo-inner { padding: 24px 28px; grid-template-columns: 96px 1fr auto; gap: 24px; } }
+.app-promo-icon { width: 72px; height: 72px; border-radius: 18px; box-shadow: 0 4px 14px rgba(18, 33, 41, .18); }
+@media (min-width: 640px) { .app-promo-icon { width: 96px; height: 96px; border-radius: 22px; } }
+.app-promo-text h2 { margin: 2px 0 6px; font-size: 1.35rem; color: var(--night); }
+.app-promo-text p { margin: 0; }
+.app-promo-text .kicker { color: var(--terracotta); }
+.app-promo-meta { font-size: .85rem; color: #5b6870; margin-top: 6px !important; }
+.app-promo-btn { grid-column: 1 / -1; text-align: center; }
+@media (min-width: 640px) { .app-promo-btn { grid-column: auto; } }
