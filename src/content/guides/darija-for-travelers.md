@@ -78,7 +78,7 @@ These are the amounts you'll hear most in shops, cafés and taxis.
 </div>
 
 <div class="note">
-💡 <strong>Francs, not dirhams?</strong> Among themselves, people in Tangier often count in <strong>frank</strong> (francs): <strong>100 frank = 1 dirham</strong>, so "500 frank" means 5 dirhams. With tourists, sellers usually switch to dirhams. If a price sounds surprisingly high, just ask whether it's in dirhams.
+💡 <strong>Francs, not dirhams?</strong> Among themselves, people in Tangier often count in <strong>frank</strong> (francs): <strong>100 frank = 1 dirham</strong>, so "500 frank" means 5 dirhams. With tourists, sellers usually switch to dirhams. If a price sounds surprisingly high, just ask whether it's in dirhams. Try our <a href="/dirham-converter/">dirham, frank and euro converter</a>.
 </div>
 
 ## Getting around

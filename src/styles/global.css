@@ -240,3 +240,15 @@ figcaption { text-align: center; font-size: .85rem; color: var(--muted); margin-
 .app-promo-meta { font-size: .85rem; color: #5b6870; margin-top: 6px !important; }
 .app-promo-btn { grid-column: 1 / -1; text-align: center; }
 @media (min-width: 640px) { .app-promo-btn { grid-column: auto; } }
+
+/* Dirham / frank / euro converter */
+.converter { background: #fff; border: 2px solid var(--sand); border-radius: 18px; padding: 20px 16px; margin: 0 0 1.6em; display: grid; gap: 14px; }
+.conv-field { display: grid; gap: 6px; }
+.conv-label { font-weight: 800; color: var(--night); }
+.conv-label small { font-weight: 400; color: #5b6870; }
+.conv-input { display: flex; align-items: center; border: 1.5px solid #d7cdbd; border-radius: 12px; background: var(--cream); overflow: hidden; }
+.conv-input:focus-within { border-color: var(--terracotta); }
+.conv-input input { flex: 1; min-width: 0; border: 0; background: transparent; font: inherit; font-size: 1.4rem; padding: 12px 14px; color: var(--night); }
+.conv-input input:focus { outline: none; }
+.conv-unit { padding: 0 14px; font-weight: 800; color: var(--terracotta); }
+.conv-hint { margin: 0; font-size: .85rem; color: #5b6870; }

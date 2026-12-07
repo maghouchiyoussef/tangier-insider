@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+import Collage from '../components/Collage.astro';
+import { EUR_TO_MAD, RATE_CHECKED, RATE_SOURCE, FRANK_PER_MAD } from '../data/rates';
+
+const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.devfoxmy.pocketdarija';
+const examples = [1, 5, 10, 20, 50, 100, 200];
+const fmtEur = (n: number) => n.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const fmtInt = (n: number) => n.toLocaleString('en-GB');
+---
+<Base
+  title="Dirham, frank and euro converter for Tangier"
+  description="Convert Moroccan dirhams to euros and to the 'frank' you hear in Tangier's shops and taxis (100 frank = 1 dirham). Simple, free and works on your phone."
+  ogImage="petit-socco-night"
+>
+  <header class="guide-head" slot="wide" style="--accent: #8f3f1f">
+    <div class="guide-head-inner">
+      <div class="guide-head-text">
+        <p class="kicker">Free tool</p>
+        <h1>Dirham, frank and euro converter</h1>
+        <p class="guide-head-meta">1 € = {EUR_TO_MAD.toFixed(2)} dirhams · rate checked {RATE_CHECKED} · 100 frank = 1 dirham</p>
+      </div>
+      <Collage photos={['petit-socco-night', 'tangier-medina-street', 'moroccan-mint-tea']} eager />
+    </div>
+    <div class="zellige" aria-hidden="true"></div>
+  </header>
+
+  <form class="converter" data-rate={EUR_TO_MAD} data-frank={FRANK_PER_MAD} onsubmit="return false">
+    <label class="conv-field">
+      <span class="conv-label">Euros</span>
+      <span class="conv-input"><input type="text" inputmode="decimal" autocomplete="off" name="eur" aria-label="Amount in euros" /><span class="conv-unit">€</span></span>
+    </label>
+    <label class="conv-field">
+      <span class="conv-label">Dirhams</span>
+      <span class="conv-input"><input type="text" inputmode="decimal" autocomplete="off" name="mad" value="10" aria-label="Amount in dirhams" /><span class="conv-unit">MAD</span></span>
+    </label>
+    <label class="conv-field">
+      <span class="conv-label">Frank <small>(what people say in Tangier)</small></span>
+      <span class="conv-input"><input type="text" inputmode="decimal" autocomplete="off" name="frank" aria-label="Amount in frank" /><span class="conv-unit">frank</span></span>
+    </label>
+    <p class="conv-hint">Type in any box: the other two update.</p>
+  </form>
+
+  <h2>What is a "frank"?</h2>
+  <p>
+    Among themselves, people in Tangier often count in <strong>frank</strong> (francs): <strong>100 frank = 1 dirham</strong>,
+    so "500 frank" means 5 dirhams. With tourists, sellers usually switch to dirhams. If a price sounds surprisingly high,
+    just ask whether it's in dirhams.
+  </p>
+
+  <h2>Quick table</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Dirhams</th><th>Frank</th><th>Euros (about)</th></tr></thead>
+      <tbody>
+        {examples.map((d) => (
+          <tr><td>{fmtInt(d)} MAD</td><td>{fmtInt(d * FRANK_PER_MAD)} frank</td><td>{fmtEur(d / EUR_TO_MAD)} €</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    💱 <strong>About the euro rate:</strong> 1 € = {EUR_TO_MAD.toFixed(2)} dirhams is the {RATE_SOURCE} on {RATE_CHECKED}.
+    Banks, exchange offices and card payments use their own rates, so the amount you actually get may differ.
+    The dirham ↔ frank part never changes.
+  </div>
+
+  <p>Want to say the price in Darija? See <a href="/darija-for-travelers/">Darija for travelers</a>: amounts in dirhams, with pronunciation.</p>
+
+  <div class="note">
+    📱 <strong>Offline on your phone:</strong> our free Android app <a href={PLAY_URL} rel="noopener">Pocket Darija</a> has
+    the same dirham ↔ frank converter, everyday phrases with audio and a "show to the driver" screen. It works without internet.
+  </div>
+
+  <script>
+    const form = document.querySelector<HTMLFormElement>('.converter');
+    if (form) {
+      const rate = Number(form.dataset.rate);
+      const frankPerMad = Number(form.dataset.frank);
+      const box = (n: string) => form.querySelector<HTMLInputElement>(`input[name="${n}"]`)!;
+      const eur = box('eur'), mad = box('mad'), frank = box('frank');
+      const parse = (s: string) => Number(s.replace(/\s/g, '').replace(',', '.'));
+      const round = (n: number, d: number) => (Number.isFinite(n) ? String(Math.round(n * 10 ** d) / 10 ** d) : '');
+      const fromMad = (m: number, skip?: HTMLInputElement) => {
+        if (skip !== eur) eur.value = round(m / rate, 2);
+        if (skip !== mad) mad.value = round(m, 2);
+        if (skip !== frank) frank.value = round(m * frankPerMad, 0);
+      };
+      const clear = (skip: HTMLInputElement) => [eur, mad, frank].forEach((i) => { if (i !== skip) i.value = ''; });
+      const on = (input: HTMLInputElement, toMad: (v: number) => number) =>
+        input.addEventListener('input', () => {
+          const v = parse(input.value);
+          if (input.value.trim() === '' || !Number.isFinite(v)) return clear(input);
+          fromMad(toMad(v), input);
+        });
+      on(eur, (v) => v * rate);
+      on(mad, (v) => v);
+      on(frank, (v) => v / frankPerMad);
+      fromMad(parse(mad.value), mad);
+    }
+  </script>
+</Base>
