@@ -252,3 +252,6 @@ figcaption { text-align: center; font-size: .85rem; color: var(--muted); margin-
 .conv-input input:focus { outline: none; }
 .conv-unit { padding: 0 14px; font-weight: 800; color: var(--terracotta); }
 .conv-hint { margin: 0; font-size: .85rem; color: #5b6870; }
+.app-promo--tool { padding-top: 0; }
+.tool-icon { display: grid; place-items: center; background: var(--night); color: var(--sand); font-weight: 800; font-size: 1.5rem; letter-spacing: 1px; }
+@media (min-width: 640px) { .tool-icon { font-size: 2rem; } }
