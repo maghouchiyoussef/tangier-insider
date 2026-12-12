@@ -8,7 +8,7 @@ draft: false
 
 O darija é o árabe falado todos os dias em Marrocos. É bastante diferente do árabe ensinado na escola e mistura palavras francesas e espanholas, sobretudo no Norte. Não precisa de saber muito: bastam algumas palavras, e em Tânger as pessoas apreciam mesmo o esforço.
 
-<div class="note">📱 <strong>Precisa dele sem internet?</strong> A nossa app gratuita para Android <a href="https://play.google.com/store/apps/details?id=com.devfoxmy.pocketdarija" rel="noopener">Pocket Darija</a> tem frases do dia a dia com áudio, um ecrã para «mostrar ao taxista» e um conversor de preços dirham ↔ frank. Funciona sem internet.</div>
+<div class="note">📱 <strong>Precisa dele sem internet?</strong> A nossa app gratuita para Android <a href="https://play.google.com/store/apps/details?id=com.devfoxmy.pocketdarija" rel="noopener">Pocket Darija</a> tem mais de 220 frases com áudio, 5 conversas curtas (táxi, porto, souk, café, uma casa marroquina), um ecrã para «mostrar ao taxista» e um conversor de preços dirham ↔ frank. Funciona sem internet.</div>
 
 ## Cumprimentos e básicos
 

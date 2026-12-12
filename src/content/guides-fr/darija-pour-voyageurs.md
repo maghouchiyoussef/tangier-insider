@@ -8,7 +8,7 @@ draft: false
 
 Le darija est l'arabe parlé chaque jour au Maroc. Il est assez différent de l'arabe enseigné à l'école et mélange des mots français et espagnols, surtout dans le Nord. Pas besoin d'en savoir beaucoup : quelques mots suffisent, et à Tanger les gens apprécient vraiment l'effort.
 
-<div class="note">📱 <strong>Besoin du darija hors ligne ?</strong> Notre application Android gratuite <a href="https://play.google.com/store/apps/details?id=com.devfoxmy.pocketdarija" rel="noopener">Pocket Darija</a> propose des phrases du quotidien avec audio, un écran « à montrer au chauffeur » et un convertisseur de prix dirham ↔ frank. Elle fonctionne sans internet.</div>
+<div class="note">📱 <strong>Besoin du darija hors ligne ?</strong> Notre application Android gratuite <a href="https://play.google.com/store/apps/details?id=com.devfoxmy.pocketdarija" rel="noopener">Pocket Darija</a> propose plus de 220 phrases audio, 5 courtes conversations (taxi, port, souk, café, une maison marocaine), un écran « à montrer au chauffeur » et un convertisseur de prix dirham ↔ frank. Elle fonctionne sans internet.</div>
 
 ## Salutations et bases
 
