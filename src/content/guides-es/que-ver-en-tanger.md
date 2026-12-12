@@ -127,3 +127,10 @@ Una playa con casas blancas bajo colinas verdes, a unos **15 km de Tánger** por
 ## Si solo tienes un día
 
 Mira nuestro [itinerario de Tánger en un día](/es/tanger-en-un-dia/).
+
+## Organiza tu visita
+
+- ¿Llegas desde España? Lee la [guía del ferry Tarifa–Tánger](/es/ferry-tarifa-tanger/), o [Tánger Med o Tánger Ville](/es/tanger-med-o-tanger-ville/) si vienes en coche.
+- ¿Poco tiempo? Sigue [Tánger en un día](/es/tanger-en-un-dia/).
+- ¿Quieres ir más lejos? [Excursión a Chefchaouen](/es/tanger-a-chefchaouen/) · [Tren a Rabat y Casablanca](/es/tren-al-boraq-tanger/)
+- Antes de ir: [¿Es seguro Tánger?](/es/es-seguro-tanger/) · [Darija para viajeros](/es/darija-para-viajeros/) · [Conversor de dírhams](/dirham-converter/) (en inglés)

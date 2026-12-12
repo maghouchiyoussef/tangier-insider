@@ -127,3 +127,10 @@ A beach with white houses below green hills, about **15 km from Tangier** on the
 ## If you only have one day
 
 See the [day trip plan in our ferry guide](/ferry-tarifa-tangier/).
+
+## Plan your visit
+
+- Coming from Spain? Read the [Tarifa to Tangier ferry guide](/ferry-tarifa-tangier/), or [Tanger Med vs Tangier Ville](/tanger-med-vs-tangier-ville/) if you arrive by car.
+- Short on time? Follow [Tangier in one day](/tangier-in-one-day/).
+- Want to go further? [Day trip to Chefchaouen](/tangier-to-chefchaouen/) · [Train to Rabat and Casablanca](/tangier-train-al-boraq/)
+- Before you go: [Is Tangier safe?](/is-tangier-safe/) · [Darija for travelers](/darija-for-travelers/) · [Dirham converter](/dirham-converter/)

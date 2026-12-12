@@ -99,7 +99,7 @@ Al salir del puerto, es normal que alguien se ofrezca a guiarte. Un educado "la,
 
 ## Dinero
 
-El dírham no se puede comprar fácilmente fuera de Marruecos. La buena noticia: nada más salir del puerto encontrarás **muchos cajeros y casas de cambio**. Saca o cambia lo que necesites allí. Muchas tiendas pequeñas y taxis solo aceptan efectivo.
+El dírham no se puede comprar fácilmente fuera de Marruecos. La buena noticia: nada más salir del puerto encontrarás **muchos cajeros y casas de cambio**. Saca o cambia lo que necesites allí. Muchas tiendas pequeñas y taxis solo aceptan efectivo. Para ver cuánto son los precios en euros o dólares, usa nuestro [conversor de dírhams](/dirham-converter/) (en inglés).
 
 ## La vuelta: de Tánger a Tarifa
 
@@ -124,3 +124,25 @@ Más ideas: [qué ver en Tánger](/es/que-ver-en-tanger/).
 ## ¿Y si llegas a Tánger Med?
 
 Tánger Med está fuera de la ciudad. Según la web oficial del puerto, puedes seguir en taxi, en el autobús urbano ALSA o en lanzadera, y el trayecto hasta Tánger dura unos 20–30 minutos (35–54 km según la zona de la ciudad). Allí no se publican precios, así que acuerda la tarifa del taxi antes de salir. Lo explicamos todo en [Tánger Med o Tánger Ville](/es/tanger-med-o-tanger-ville/).
+
+## Respuestas rápidas
+
+**¿Cuánto dura el ferry de Tarifa a Tánger?**
+Alrededor de 1 hora hasta Tánger Ville, el puerto de la ciudad. De Algeciras a Tánger Med es alrededor de 1 hora y media, y Tánger Med está fuera de la ciudad.
+
+**¿Cuánto cuesta el ferry?**
+El 22 de noviembre de 2026, para un adulto a pie un día laborable de diciembre: **41 €** ida con Baleària y **317 MAD** con AML (una promoción). Mira la [tabla de precios](#precios-de-los-billetes-tarifa--tánger-ville) y comprueba siempre el precio actual.
+
+**¿Cuáles son los horarios del ferry?**
+Un día laborable de diciembre, Baleària tenía 6 salidas al día desde Tarifa y AML 4 (mira [Salidas y check-in](#salidas-y-check-in)). Los horarios cambian según la temporada: comprueba tu fecha exacta en las webs de las navieras.
+
+**¿Dónde es el control de pasaportes?**
+Hacia Marruecos: **a bordo**, durante la travesía. De vuelta a España: **en el edificio del puerto de Tánger, antes de embarcar**.
+
+**¿Se puede visitar Tánger en un día desde Tarifa?**
+Sí. Coge un ferry por la mañana, visita la medina, la Kasbah y el Café Hafa, y vuelve al puerto al menos 1 hora antes de tu ferry de vuelta (2 horas con AML). Mira el [plan de un día](#excursión-de-un-día-desde-tarifa-un-plan-sencillo).
+
+**¿Dónde consigo dírhams?**
+En los cajeros y casas de cambio justo a la salida del puerto de Tánger Ville. Es difícil comprar dírhams en España.
+
+**¿Y después?** [Tánger en un día](/es/tanger-en-un-dia/) · [Qué ver en Tánger](/es/que-ver-en-tanger/) · [Tren a Rabat y Casablanca](/es/tren-al-boraq-tanger/) · [Darija para viajeros](/es/darija-para-viajeros/)

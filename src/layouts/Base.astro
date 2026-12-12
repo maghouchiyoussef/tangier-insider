@@ -70,6 +70,11 @@ const legal = (p: string) => `/${p}/`;
         gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
         gtag('js', new Date());
         gtag('config', id);
+        // Count clicks to our app on Google Play as 'play_click' (mark it as a key event in GA if wanted).
+        document.addEventListener('click', function (e) {
+          var a = e.target && e.target.closest ? e.target.closest('a[href*="play.google.com"]') : null;
+          if (a) gtag('event', 'play_click', { link_url: a.href, page_path: location.pathname });
+        });
       </script>
     )}
     {GA_MEASUREMENT_ID && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>}

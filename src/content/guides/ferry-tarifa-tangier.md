@@ -30,7 +30,7 @@ This is the most common mistake visitors make: the two main crossings arrive at 
 
 </div>
 
-**Visiting Tangier itself? Take the Tarifa ferry.** You walk off the boat in the city. From Tanger Med you still need a taxi, bus or shuttle to reach Tangier: the port's official website gives 20–30 minutes by road.
+**Visiting Tangier itself? Take the Tarifa ferry.** (More in [Tanger Med vs Tangier Ville](/tanger-med-vs-tangier-ville/).) You walk off the boat in the city. From Tanger Med you still need a taxi, bus or shuttle to reach Tangier: the port's official website gives 20–30 minutes by road.
 
 <div class="note">
 ℹ️ DFDS (formerly FRS) announced on its website that it is stopping its Tarifa–Tangier Ville service. Check its site before planning around it.
@@ -99,7 +99,7 @@ Expect people offering to guide you as you leave the port. A polite "la, shukran
 
 ## Money
 
-The Moroccan dirham can't easily be bought outside Morocco. Good news: as soon as you walk out of the port you'll find **plenty of ATMs and exchange offices** (bureaux de change). Withdraw or change what you need there. Many small shops and taxis only take cash.
+The Moroccan dirham can't easily be bought outside Morocco. Good news: as soon as you walk out of the port you'll find **plenty of ATMs and exchange offices** (bureaux de change). Withdraw or change what you need there. Many small shops and taxis only take cash. To see what prices mean in euros or dollars, use our [dirham converter](/dirham-converter/).
 
 ## Going back: Tangier to Tarifa
 
@@ -124,3 +124,25 @@ More ideas: [things to do in Tangier](/things-to-do-in-tangier/).
 ## Arriving at Tanger Med instead?
 
 Tanger Med is outside the city. According to the port's official website, you can continue by taxi, the ALSA city bus, or a shuttle, and the drive to Tangier takes about 20–30 minutes (35–54 km depending on which part of the city you're going to). Prices are not published there, so agree on any taxi fare before you set off.
+
+## Quick answers
+
+**How long is the ferry from Tarifa to Tangier?**
+About 1 hour to Tangier Ville, the city port. From Algeciras to Tanger Med it's about 1.5 hours, and Tanger Med is outside the city.
+
+**How much is the ferry?**
+On 22 November 2026, for one adult on foot on a December weekday: **41 €** one way with Baleària and **317 MAD** with AML (a promotion). See the [price table](#ticket-prices-tarifa--tangier-ville) and always check the live price.
+
+**What is the ferry schedule?**
+On a December weekday, Baleària listed 6 departures a day from Tarifa and AML 4 (see [Departures and check-in](#departures-and-check-in)). Timetables change with the season: check your exact date on the companies' websites.
+
+**Where is passport control?**
+Going to Morocco: **on board**, during the crossing. Coming back to Spain: **in the port building in Tangier, before you board**.
+
+**Can I visit Tangier on a day trip from Tarifa?**
+Yes. Take a morning ferry, see the medina, the Kasbah and Café Hafa, and be back at the port at least 1 hour before your return (2 hours with AML). See the [day trip plan](#day-trip-from-tarifa-a-simple-plan).
+
+**Where do I get dirhams?**
+At the ATMs and exchange offices just outside Tangier Ville port. Dirhams are hard to buy in Spain.
+
+**What next?** [Tangier in one day](/tangier-in-one-day/) · [Things to do in Tangier](/things-to-do-in-tangier/) · [Train to Rabat and Casablanca](/tangier-train-al-boraq/) · [Darija for travelers](/darija-for-travelers/)
