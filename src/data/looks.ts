@@ -9,6 +9,7 @@ export const looks: Record<string, Look> = {
   'ferry-tarifa-tangier': { color: '#0f5c6e', photos: ['tangier-ville-port-view', 'tangier-bay-port-beach', 'tangier-old-buildings-near-port'] },
   'tanger-med-vs-tangier-ville': { color: '#24467a', photos: ['tanger-med-passenger-terminal', 'bab-el-bahr-port-view', 'tangier-ville-port-view'] },
   'tangier-train-al-boraq': { color: '#5b2a4a', photos: ['tangier-ville-train-station', 'tangier-ville-station-area', 'tangier-new-town-street'] },
+  'money-in-tangier': { color: '#2f6b4f', photos: ['tangier-new-town-bay', 'petit-socco-night', 'tangier-ville-port-view'] },
   'is-tangier-safe': { color: '#1b3340', photos: ['tangier-medina-street', 'petit-socco-night', 'tangier-medina-rooftops'] },
   'tangier-to-chefchaouen': { color: '#2b5fa8', photos: ['chefchaouen-blue-lane-blankets', 'chefchaouen-blue-stairs-tiles', 'chefchaouen-town-view'] },
   'darija-for-travelers': { color: '#2f6b4f', photos: ['moroccan-mint-tea', 'petit-socco-night', 'cafe-hafa-sign-1921'] },
