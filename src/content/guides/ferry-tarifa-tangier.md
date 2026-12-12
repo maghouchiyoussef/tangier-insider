@@ -127,22 +127,28 @@ Tanger Med is outside the city. According to the port's official website, you ca
 
 ## Quick answers
 
-**How long is the ferry from Tarifa to Tangier?**
+### How long is the ferry from Tarifa to Tangier?
+
 About 1 hour to Tangier Ville, the city port. From Algeciras to Tanger Med it's about 1.5 hours, and Tanger Med is outside the city.
 
-**How much is the ferry?**
+### How much is the ferry?
+
 On 22 November 2026, for one adult on foot on a December weekday: **41 €** one way with Baleària and **317 MAD** with AML (a promotion). See the [price table](#ticket-prices-tarifa--tangier-ville) and always check the live price.
 
-**What is the ferry schedule?**
+### What is the ferry schedule?
+
 On a December weekday, Baleària listed 6 departures a day from Tarifa and AML 4 (see [Departures and check-in](#departures-and-check-in)). Timetables change with the season: check your exact date on the companies' websites.
 
-**Where is passport control?**
+### Where is passport control?
+
 Going to Morocco: **on board**, during the crossing. Coming back to Spain: **in the port building in Tangier, before you board**.
 
-**Can I visit Tangier on a day trip from Tarifa?**
+### Can I visit Tangier on a day trip from Tarifa?
+
 Yes. Take a morning ferry, see the medina, the Kasbah and Café Hafa, and be back at the port at least 1 hour before your return (2 hours with AML). See the [day trip plan](#day-trip-from-tarifa-a-simple-plan).
 
-**Where do I get dirhams?**
+### Where do I get dirhams?
+
 At the ATMs and exchange offices just outside Tangier Ville port. Dirhams are hard to buy in Spain.
 
 **What next?** [Tangier in one day](/tangier-in-one-day/) · [Things to do in Tangier](/things-to-do-in-tangier/) · [Train to Rabat and Casablanca](/tangier-train-al-boraq/) · [Darija for travelers](/darija-for-travelers/)
