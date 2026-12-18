@@ -17,6 +17,16 @@ const tags: Record<string, string> = {
   'tangier-train-al-boraq': 'Getting around',
   'is-tangier-safe': 'Practical',
   'darija-for-travelers': 'Language',
+  'ibn-battuta-museum-tangier': 'Sights',
+  'caves-of-hercules': 'Sights',
+  'cap-spartel-lighthouse': 'Sights',
+  'borj-dar-el-baroud': 'Sights',
+  'grand-socco-petit-socco': 'Sights',
+  'tangier-medina-guide': 'Sights',
+  'tangier-airport-to-city': 'Getting here',
+  'where-to-stay-in-tangier': 'Practical',
+  'food-in-tangier': 'Food',
+  'money-in-tangier': 'Practical',
 };
 const rank = (id: string) => (order.includes(id) ? order.indexOf(id) : order.length);
 const guides = (await getCollection('guides', ({ data }) => !data.draft)).sort((a, b) => rank(a.id) - rank(b.id));
