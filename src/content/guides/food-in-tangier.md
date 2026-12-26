@@ -104,7 +104,7 @@ Use our [dirham converter](/dirham-converter/) to see these in your own currency
 - **Carry cash.** Small cafés, stalls and many restaurants don't take cards. See our [money in Tangier](/money-in-tangier/) guide.
 - **Tipping:** not required, but common. Leaving a few dirhams in a café, or around 10 percent in a sit-down restaurant if you are happy, is normal.
 - **Alcohol:** it is served in some hotels, bars and licensed restaurants, but many local restaurants don't serve it at all.
-- **Ramadan:** during the month of fasting, many cafés and restaurants close during the day and open at sunset for *ftour* (the meal that breaks the fast). It is a special time to visit, but plan your meals.
+- **Ramadan:** during the month of fasting, many cafés and restaurants close during the day and open at sunset for *ftour* (the meal that breaks the fast). It is a special time to visit, but plan your meals. See our guide to [Tangier during Ramadan](/tangier-during-ramadan/).
 - **Water:** many visitors prefer bottled water. Bottles are cheap in every shop.
 - **Learn food words:** "bnin" (delicious), "shukran" (thank you), "l'hsab, 3afak" (the bill, please). Our [Darija for travelers](/darija-for-travelers/) guide has more, and the free Pocket Darija app has a café and restaurant section with audio.
 

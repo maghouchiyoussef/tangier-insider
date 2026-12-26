@@ -3,7 +3,7 @@ title: "Tangier during Ramadan 2027: what's open, where to eat and what to avoid
 description: "Visiting Tangier during Ramadan: expected 2027 dates, where to eat by day, breaking the fast with locals, the rush before sunset, evenings in the city and how to be respectful."
 updated: 2026-12-26
 image: petit-socco-night
-draft: true
+draft: false
 ---
 
 <!-- Local information: Youssef, December 2026. Sunset times: calculated for Tangier's coordinates. -->
