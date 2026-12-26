@@ -30,7 +30,7 @@ Ruelas, pequenas lojas e vida do dia a dia. Perca-se um pouco: faz parte do enca
 
 <figure>
 <img src="/images/tangier-medina-street.webp" width="900" height="1600" alt="Uma rua pedonal da medina de Tânger com lojas, a placa de um hotel e um restaurante" loading="lazy" decoding="async" />
-<figcaption>Uma rua da medina de Tânger. Foto: Pexels</figcaption>
+<figcaption>Uma rua da medina de Tânger. Foto: Tangier Insider</figcaption>
 </figure>
 
 ### Grand Socco e Petit Socco

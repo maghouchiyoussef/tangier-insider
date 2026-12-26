@@ -30,7 +30,7 @@ Callejuelas, tiendecitas y vida cotidiana. Piérdete un poco: forma parte de la 
 
 <figure>
 <img src="/images/tangier-medina-street.webp" width="900" height="1600" alt="Una calle peatonal de la medina de Tánger con tiendas, el cartel de un hotel y un restaurante" loading="lazy" decoding="async" />
-<figcaption>Una calle de la medina de Tánger. Foto: Pexels</figcaption>
+<figcaption>Una calle de la medina de Tánger. Foto: Tangier Insider</figcaption>
 </figure>
 
 ### Gran Zoco y Zoco Chico

@@ -12,7 +12,7 @@ Compared to the medinas of Fes or Marrakech, Tangier's is smaller and easier to 
 
 <figure>
 <img src="/images/tangier-medina-street.webp" width="900" height="1600" alt="A pedestrian street in Tangier's medina with shops, a hotel sign and a restaurant" loading="lazy" decoding="async" />
-<figcaption>A street in the medina. Photo: Pexels</figcaption>
+<figcaption>A street in the medina. Photo: Tangier Insider</figcaption>
 </figure>
 
 ## How the medina is laid out

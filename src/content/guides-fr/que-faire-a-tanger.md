@@ -30,7 +30,7 @@ Ruelles, petites boutiques et vie quotidienne. Perdez-vous un peu, ça fait part
 
 <figure>
 <img src="/images/tangier-medina-street.webp" width="900" height="1600" alt="Une rue piétonne de la médina de Tanger avec des boutiques, l'enseigne d'un hôtel et un restaurant" loading="lazy" decoding="async" />
-<figcaption>Une rue de la médina de Tanger. Photo : Pexels</figcaption>
+<figcaption>Une rue de la médina de Tanger. Photo : Tangier Insider</figcaption>
 </figure>
 
 ### Grand Socco et Petit Socco

@@ -1,7 +1,7 @@
 ---
 title: "What to eat in Tangier: local dishes, street food and typical prices"
 description: "A local's guide to food in Tangier: kalinti, bissara, fresh fish, tagines, Friday couscous, mint tea and pastries, with typical prices in dirhams and tips for eating out."
-updated: 2026-12-16
+updated: 2026-12-26
 image: moroccan-mint-tea
 draft: false
 ---
@@ -53,7 +53,7 @@ Fish restaurants range from very simple places where you pay a fixed price for a
 
 ## Tagines, couscous and family dishes
 
-- **Tagine:** the slow-cooked stew named after the clay pot it is cooked in. Classics are chicken with preserved lemon and olives, kefta (meatballs) with eggs and tomato, and beef or lamb with prunes. In a simple local restaurant, a chicken or kefta tagine is often around **30 to 60 MAD**. In tourist restaurants and riads, expect more.
+- **Tagine:** the slow-cooked stew named after the clay pot it is cooked in. Classics are chicken with preserved lemon and olives, kefta (meatballs) with eggs and tomato, and beef or lamb with prunes. In a simple local restaurant, a chicken or kefta tagine is often around **40 to 60 MAD**. In tourist restaurants and riads, expect more.
 - **Couscous:** traditionally a **Friday** meal, eaten after midday prayers. Many restaurants cook it only on Friday, so that is the day to try it.
 - **Harira:** the tomato, lentil and chickpea soup. It is everywhere during Ramadan, when it is eaten to break the fast, and many places serve it all year.
 - **Grilled meat:** brochettes (skewers) and kefta from small grills, served in bread or on a plate with salad and fries. A sandwich from a neighbourhood grill is often in the range of **15 to 30 MAD**.
@@ -80,7 +80,7 @@ Fruit and vegetables in Tangier are seasonal and cheap. Juice stands and cafés 
 
 ## Typical prices at a glance
 
-Rough ranges in Moroccan dirhams (MAD) for local, non-tourist places, December 2026. Tourist areas, hotels and the marina cost more.
+Rough ranges in Moroccan dirhams (MAD) for local, non-tourist places, based on what I see living here in December 2026. Tourist areas, hotels and the marina cost more.
 
 | Item | Rough price |
 |---|---|
@@ -88,10 +88,12 @@ Rough ranges in Moroccan dirhams (MAD) for local, non-tourist places, December 2
 | Piece of kalinti | a few dirhams |
 | Mint tea or coffee (neighbourhood café) | under 15 MAD |
 | Grill sandwich (brochettes or kefta) | 15 to 30 MAD |
-| Tagine in a simple local restaurant | 30 to 60 MAD |
+| Tagine or other popular meal in a simple local restaurant | 40 to 60 MAD |
 | Fish set meal in a popular fish restaurant | varies, ask before ordering |
-| Full meal in a mid-range restaurant | from about 150 MAD per person |
+| Meal in a mid-range restaurant | about 100 to 150 MAD per person, depending on what you order |
 | Bottle of water (1.5 L, shop) | around 5 to 7 MAD |
+
+In a mid-range restaurant, about 150 MAD should get you a starter, a main course and a dessert.
 
 Use our [dirham converter](/dirham-converter/) to see these in your own currency.
 
@@ -114,7 +116,7 @@ Kalinti, a hot slice made from chickpea flour, sold in the medina and local neig
 
 ### How much does a meal cost in Tangier?
 
-A simple local meal can cost under 60 MAD. A full meal in a mid-range restaurant starts around 150 MAD per person.
+A simple local meal usually costs 40 to 60 MAD. In a mid-range restaurant, expect about 100 to 150 MAD per person. At the top of that range you can have a starter, a main course and a dessert.
 
 ### When can I eat couscous?
 
