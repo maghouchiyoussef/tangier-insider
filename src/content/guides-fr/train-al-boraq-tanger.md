@@ -17,7 +17,7 @@ Le train à grande vitesse marocain, l'**Al Boraq**, relie Tanger à Kénitra, R
 
 - **Tanger – Rabat Agdal :** 1 h 22. **Tanger – Casablanca :** 2 h 17.
 - **Trains :** environ un par heure, du petit matin à 21 h.
-- **Prix :** à partir de 89 MAD en réservant tôt. Beaucoup de trains coûtent plus cher.
+- **Prix :** à partir de 89 MAD en réservant tôt pour un jour ordinaire. Le week-end et les jours de fête coûtent en général plus cher.
 - **Billets :** dans l'application ONCF Voyages, en ligne ou en gare.
 - **Arrivée en gare :** environ 30 minutes avant si vous avez déjà votre billet, plus tôt sinon.
 
@@ -60,6 +60,8 @@ L'ONCF vend un tarif fixe appelé [Yalla Al Boraq](https://www.oncf-voyages.ma/y
 - Il faut l'acheter **au moins 7 jours avant** le voyage.
 - Les places sont limitées et peuvent être épuisées sur le train voulu.
 - Il n'est **ni échangeable ni remboursable**. Si vos plans peuvent changer, prenez un billet flexible.
+
+**D'après mon expérience, la date compte plus que l'avance.** Les jours ordinaires, réserver environ deux semaines avant donne en général les prix les plus bas. Le week-end, pendant les vacances, l'Aïd et les autres grandes occasions, j'ai vu le prix rester au niveau standard même deux mois à l'avance. Si vous avez le choix, voyagez un jour de semaine ordinaire.
 
 ## Acheter son billet
 
@@ -130,7 +132,7 @@ En 2ᵉ classe, de 89 à 145 MAD le jour de notre vérification. Les prix change
 
 ### Faut-il réserver à l'avance ?
 
-Pas toujours, mais c'est moins cher, et c'est conseillé pendant les fêtes. Le tarif à 89 MAD s'achète au moins 7 jours avant.
+Pas toujours. Les jours ordinaires, réserver environ deux semaines avant revient en général moins cher. Pendant les fêtes, réservez tôt pour avoir une place, pas pour payer moins. Le tarif à 89 MAD s'achète au moins 7 jours avant.
 
 ### Peut-on visiter Tanger en une journée depuis Rabat ou Casablanca ?
 

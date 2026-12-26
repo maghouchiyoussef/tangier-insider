@@ -17,7 +17,7 @@ O comboio de alta velocidade de Marrocos, o **Al Boraq**, liga Tânger a Kenitra
 
 - **De Tânger a Rabat Agdal:** 1h22. **De Tânger a Casablanca:** 2h17.
 - **Comboios:** cerca de um por hora, do início da manhã até às 21h.
-- **Preço:** a partir de 89 MAD se reservar cedo. Muitos comboios custam mais.
+- **Preço:** a partir de 89 MAD se reservar cedo para um dia normal. Aos fins de semana e feriados costuma ser mais caro.
 - **Bilhetes:** na app ONCF Voyages, online ou na estação.
 - **Chegada:** cerca de 30 minutos antes se já tiver bilhete, mais cedo se não tiver.
 
@@ -60,6 +60,8 @@ A ONCF vende uma tarifa fixa chamada [Yalla Al Boraq](https://www.oncf-voyages.m
 - Tem de ser comprada **pelo menos 7 dias antes** da viagem.
 - Os lugares são limitados e podem esgotar no comboio que quer.
 - **Não pode ser trocada nem reembolsada.** Se os seus planos podem mudar, escolha um bilhete flexível.
+
+**Pela minha experiência, a data conta mais do que a antecedência.** Em dias normais, reservar cerca de duas semanas antes costuma dar os preços mais baixos. Aos fins de semana, nas férias, no Eid e noutras datas especiais, já vi o preço manter-se no nível normal mesmo com dois meses de antecedência. Se puder escolher, viaje num dia útil normal.
 
 ## Comprar o bilhete
 
@@ -130,7 +132,7 @@ Em 2.ª classe, de 89 a 145 MAD no dia em que verificámos. Os preços mudam con
 
 ### É preciso reservar com antecedência?
 
-Nem sempre, mas é mais barato, e é boa ideia nos feriados. A tarifa de 89 MAD compra-se pelo menos 7 dias antes.
+Nem sempre. Em dias normais, reservar cerca de duas semanas antes costuma ser mais barato. Nos feriados, reserve cedo para garantir lugar, não para pagar menos. A tarifa de 89 MAD compra-se pelo menos 7 dias antes.
 
 ### Dá para visitar Tânger num dia a partir de Rabat ou Casablanca?
 

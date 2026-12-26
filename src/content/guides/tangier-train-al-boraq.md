@@ -17,7 +17,7 @@ Morocco's high-speed train, **Al Boraq**, links Tangier to Kenitra, Rabat and Ca
 
 - **Tangier to Rabat Agdal:** 1 h 22. **Tangier to Casablanca:** 2 h 17.
 - **Trains:** about one every hour, from early morning to 21:00.
-- **Price:** from 89 MAD if you book early. Many trains cost more.
+- **Price:** from 89 MAD if you book early for an ordinary day. Weekends and holidays usually cost more.
 - **Tickets:** in the ONCF Voyages app, online or at the station.
 - **Arrive:** about 30 minutes before if you already have your ticket, earlier if you don't.
 
@@ -60,6 +60,8 @@ ONCF sells a fixed low fare called [Yalla Al Boraq](https://www.oncf-voyages.ma/
 - You must buy it **at least 7 days before** you travel.
 - The number of seats is limited, so it can be sold out on the train you want.
 - It **can't be exchanged or refunded**. If your plans may change, choose a flexible ticket.
+
+**From my experience, the date matters more than how early you book.** On ordinary days, booking about two weeks ahead usually gets you the lower prices. For weekends, school holidays, Eid and other special occasions, I've seen the price stay at the standard level even two months ahead. If you can choose, travel on an ordinary weekday.
 
 ## How to buy your ticket
 
@@ -136,7 +138,7 @@ In 2nd class, from 89 to 145 MAD on the day we checked. Prices change with the d
 
 ### Do I need to book in advance?
 
-Not always, but it's cheaper, and it's a good idea around holidays. The 89 MAD fare must be bought at least 7 days ahead.
+Not always. On ordinary days, booking about two weeks ahead is usually cheaper. Around holidays, book early to get a seat, not to get a low price. The 89 MAD fare must be bought at least 7 days ahead.
 
 ### Can I visit Tangier for the day from Casablanca or Rabat?
 

@@ -17,7 +17,7 @@ El tren de alta velocidad de Marruecos, el **Al Boraq**, une Tánger con Kenitra
 
 - **De Tánger a Rabat Agdal:** 1 h 22. **De Tánger a Casablanca:** 2 h 17.
 - **Trenes:** más o menos uno cada hora, desde primera hora hasta las 21:00.
-- **Precio:** desde 89 MAD si reservas pronto. Muchos trenes cuestan más.
+- **Precio:** desde 89 MAD si reservas pronto para un día normal. Los fines de semana y festivos suelen costar más.
 - **Billetes:** en la app ONCF Voyages, en la web o en la estación.
 - **Llegada:** unos 30 minutos antes si ya tienes billete, y con más tiempo si no lo tienes.
 
@@ -60,6 +60,8 @@ ONCF vende una tarifa fija llamada [Yalla Al Boraq](https://www.oncf-voyages.ma/
 - Hay que comprarla **al menos 7 días antes** del viaje.
 - Las plazas son limitadas y pueden agotarse en el tren que quieres.
 - **No se puede cambiar ni reembolsar.** Si tus planes pueden cambiar, elige un billete flexible.
+
+**Por mi experiencia, la fecha importa más que la antelación.** En días normales, reservar unas dos semanas antes suele dar los precios más bajos. En fines de semana, vacaciones, el Eid y otras fechas señaladas, he visto que el precio se queda en el nivel estándar incluso con dos meses de antelación. Si puedes elegir, viaja en un día laborable normal.
 
 ## Cómo comprar el billete
 
@@ -130,7 +132,7 @@ En 2.ª clase, entre 89 y 145 MAD el día que lo consultamos. Los precios cambia
 
 ### ¿Hay que reservar con antelación?
 
-No siempre, pero sale más barato y es buena idea en festivos. La tarifa de 89 MAD se compra al menos 7 días antes.
+No siempre. En días normales, reservar unas dos semanas antes suele salir más barato. En festivos, reserva pronto para asegurar el asiento, no para pagar menos. La tarifa de 89 MAD se compra al menos 7 días antes.
 
 ### ¿Se puede visitar Tánger en un día desde Rabat o Casablanca?
 
