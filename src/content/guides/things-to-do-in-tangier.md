@@ -49,7 +49,7 @@ Open **Monday to Friday, 10:00–13:00 and 15:00–17:00** (weekends for groups 
 ## Views and cafés
 
 ### Café Hafa
-A terraced café above the sea, famous for mint tea and sunsets. The sign at the entrance says it was founded in 1921.
+A terraced café above the sea, famous for mint tea and sunsets. It's a café I recommend to visitors. The sign at the entrance says it was founded in 1921.
 
 <figure>
 <img src="/images/cafe-hafa-sign-1921.webp" width="1600" height="1279" alt="Café Hafa entrance sign reading Café Hafa fondé 1921" loading="lazy" decoding="async" />

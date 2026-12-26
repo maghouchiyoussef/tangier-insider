@@ -25,7 +25,7 @@ For a long time the square was an open-air market where farmers from the country
 
 - **Bab el Fahs:** the big arched gate on the side of the square leading into the medina. Walk through it and you are on the main street to the Petit Socco.
 - **The Mendoubia gardens:** a shady garden next to the square, behind another gate. It is known for a very large old tree that locals say is centuries old. The building in the garden was the residence of the *Mendoub*, the Sultan's representative in Tangier during the time of the international zone (1923 to 1956).
-- **Cinema Rif:** the old cinema on the square, built in the 1930s. Today it is the **Cinémathèque de Tanger**, an art cinema with a café on the square. It is a relaxed place to sit with a coffee.
+- **Cinema Rif:** the old cinema on the square, built in the 1930s. Today it is the **Cinémathèque de Tanger**, an art cinema with a café on the square. The location is central and you can sit down for a while. Expect a simple, popular café with ordinary drinks, not a fancy one.
 - **Sidi Bou Abid mosque:** the mosque with the colourful tiled minaret at the edge of the square. Non-Muslims cannot enter mosques in Morocco, but the minaret is beautiful from outside.
 - **St Andrew's Church:** a short walk from the square, an Anglican church built in the 1890s in a Moroccan style, with a quiet garden cemetery.
 - **The food markets:** around the square and just inside the medina there are covered markets and stalls where people from Tangier buy fish, meat, spices, olives and fruit.
@@ -44,7 +44,7 @@ Today it is calmer. It is a place to sit, drink a mint tea and watch the medina 
 
 ### The cafés of the Petit Socco
 
-The square is lined with small cafés with tables outside. The most famous are **Café Tingis** and **Café Central**, both names that appear in old stories about Tangier. Prices are simple: a mint tea or a coffee costs a few dirhams more than in a neighbourhood café, but you are paying for the location.
+The square is lined with small cafés with tables outside. The most famous are **Café Tingis** and **Café Central**, both names that appear in old stories about Tangier. Of the two, I recommend Café Tingis. Café Central is a popular, everyday place, but it isn't one I'd especially recommend. Prices are simple: a mint tea or a coffee costs a few dirhams more than in a neighbourhood café, but you are paying for the location.
 
 ### What's around the Petit Socco
 
@@ -99,7 +99,7 @@ Yes, the gardens next to the Grand Socco are open to the public and free.
 
 ### Where can I have a tea in the Petit Socco?
 
-Café Tingis and Café Central are the most famous. Any café on the square is fine for a tea.
+Café Tingis and Café Central are the most famous. I recommend Café Tingis.
 
 ## More from Tangier
 
