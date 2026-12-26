@@ -111,7 +111,7 @@ El cabo donde el Mediterráneo se encuentra con el Atlántico, con su faro. Pase
 </figure>
 
 ### Cuevas de Hércules
-Cuevas junto al mar con una famosa abertura con forma de África, cerca del Cabo Espartel. La entrada cuesta poco; no hay web oficial con horarios ni precios actuales, así que compruébalo allí.
+Cuevas junto al mar con una famosa abertura con forma de África, cerca del Cabo Espartel. La entrada cuesta unos 80 MAD para adultos extranjeros ([guía francesa](https://www.vanupied.com/maroc/guide-tanger/grotte-d-hercule-a-tanger.html)). Los precios pueden cambiar, así que compruébalo en la entrada.
 
 ### Playa de Achakar
 Una larga playa atlántica junto a las cuevas, ideal para pasear después de visitarlas.

@@ -111,7 +111,7 @@ O cabo onde o Mediterrâneo encontra o Atlântico, com o seu farol. Passear no c
 </figure>
 
 ### Grutas de Hércules
-Grutas junto ao mar com uma famosa abertura em forma de África, perto do Cabo Espartel. A entrada custa pouco; não há site oficial com horários nem preços atualizados, por isso confirme no local.
+Grutas junto ao mar com uma famosa abertura em forma de África, perto do Cabo Espartel. A entrada custa cerca de 80 MAD para adultos estrangeiros ([guia francês](https://www.vanupied.com/maroc/guide-tanger/grotte-d-hercule-a-tanger.html)). Os preços podem mudar, por isso confirme no local.
 
 ### Praia de Achakar
 Uma longa praia atlântica junto às grutas, ótima para um passeio depois da visita.

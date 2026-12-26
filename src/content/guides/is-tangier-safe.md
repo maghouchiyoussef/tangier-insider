@@ -40,8 +40,11 @@ Women walk around Tangier normally, alone or together, and it is generally safe.
 
 ## Useful numbers
 
-- **Police: 19**
-- **Ambulance and fire: 15**
+- **Police: 190** from a mobile phone (19 from a landline)
+- **Ambulance and fire: 150** from a mobile phone (15 from a landline)
+- **Gendarmerie (outside the city): 177**
+
+Source: [UK government travel advice for Morocco](https://www.gov.uk/foreign-travel-advice/morocco/getting-help) and the [Dutch foreign ministry](https://www.nederlandwereldwijd.nl/landen/marokko/reizen/reisadvies), checked in December 2026.
 
 ## Bottom line
 

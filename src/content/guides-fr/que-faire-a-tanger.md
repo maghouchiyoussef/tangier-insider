@@ -111,7 +111,7 @@ Le cap où la Méditerranée rencontre l'Atlantique, avec son phare. Se promener
 </figure>
 
 ### Grottes d'Hercule
-Des grottes au bord de la mer avec une célèbre ouverture en forme d'Afrique, près du cap Spartel. L'entrée coûte peu ; il n'y a pas de site officiel avec horaires ni prix à jour, vérifiez donc sur place.
+Des grottes au bord de la mer avec une célèbre ouverture en forme d'Afrique, près du cap Spartel. L'entrée coûte environ 80 MAD pour les adultes étrangers ([source](https://www.vanupied.com/maroc/guide-tanger/grotte-d-hercule-a-tanger.html)). Les prix peuvent changer, vérifiez donc sur place.
 
 ### Plage d'Achakar
 Une longue plage atlantique à côté des grottes, parfaite pour une promenade après la visite.

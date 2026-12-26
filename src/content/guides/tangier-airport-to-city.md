@@ -1,7 +1,7 @@
 ---
 title: "Tangier airport to the city: taxi, bus and prices (Ibn Battouta Airport)"
 description: "How to get from Tangier Ibn Battouta Airport (TNG) to the city centre, the medina or the train station: official taxi fares, the airport bus, travel times and local tips."
-updated: 2026-12-16
+updated: 2026-12-26
 image: tangier-new-town-street
 draft: false
 ---
@@ -21,7 +21,7 @@ When you leave the arrivals hall, you will find the taxi rank right outside. At 
 
 ### Official fixed fares
 
-The airport authority (ONDA) posts fixed taxi fares from the airport. According to travel guides that reported the posted tariff in October 2026, the fares are **per car**, not per person:
+Airport taxis have fixed fares, and they are **per car**, not per person. I could not find the full list on the airport authority's website, so the figures below come from [Wikivoyage's Tangier page](https://en.wikivoyage.org/wiki/Tangier) and match [Airmundo's airport taxi page](https://airmundo.com/en/tangier-ibn-battouta-airport/taxi/) (both checked in December 2026):
 
 | Destination | Day (05:30 to 22:30) | Night |
 |---|---|---|
@@ -45,7 +45,7 @@ If you arrive late at night, with children or lots of luggage, many hotels and r
 
 ## Option 2: the airport bus
 
-Since June 2024, a public bus line connects the airport to the city.
+Since June 2024, a public bus line connects the airport to the city. The price, frequency and stops below were [announced at the launch](https://www.bladi.net/bus-aeroport-tanger-prix,108710.html).
 
 - **Price:** about **40 MAD** per person.
 - **Frequency:** roughly **once an hour**.
@@ -53,7 +53,7 @@ Since June 2024, a public bus line connects the airport to the city.
 - **Travel time:** about 30 to 40 minutes.
 - **Where to catch it:** the stop is outside the arrivals hall, near the taxi area.
 
-The line was first run by ALSA, the company that runs the city buses, and was shown as the "AE" (Aerobus) line. Some recent reports say the operator may have changed in late 2025, so the line name and the timetable may be different when you arrive. **Check the timetable at the stop or at the airport information desk**, especially for the last bus of the evening.
+The line is run by ALSA and shown as "AE" on the bus, according to a [French travel guide updated in May 2026](https://www.vanupied.com/maroc/guide-tanger/aeroport-de-tanger-ibn-battouta-rejoindre-le-centre-ville.html). Travellers report different departure times in the comments of [this step-by-step post about the bus](https://philipmallis.com/2025/08/06/how-to-use-the-tangier-airport-bus/), so don't rely on an exact minute. **Check the timetable at the stop or at the airport information desk**, especially for the last bus of the evening.
 
 Pay in cash, in dirhams. Card payment on board is not reliable.
 

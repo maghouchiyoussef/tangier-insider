@@ -1,7 +1,7 @@
 ---
 title: "Borj Dar el Baroud: the cannons and walls of Tangier"
 description: "Borj Dar el Baroud in Tangier: the old fort above the port with its giant Armstrong cannon and a centre about the city's walls. History, what's inside, hours and prices."
-updated: 2026-12-16
+updated: 2026-12-26
 image: bab-el-bahr-port-view
 draft: false
 ---
@@ -23,7 +23,7 @@ The fort is at the **north-east corner of the medina wall**, above the Tangier V
 - **From the Petit Socco:** about 5 to 10 minutes downhill through the medina lanes towards the sea.
 - **From the marina promenade:** walk towards the old walls and take the stairs and ramps up to the fort.
 
-The city's tourism website gives the address as Place Bab el Marsa, Boulevard Mohammed VI, which is the square at the port entrance.
+The [city's website](https://fr.tanger.ma/sites/sites-culturels-crees-par-le-port-tanger-ville/) gives the address as Place Bab el Marsa, Boulevard Mohammed VI, which is the square at the port entrance.
 
 ## A short history
 
@@ -31,9 +31,9 @@ Tangier has been fought over for centuries, because whoever controls it watches 
 
 The fortifications at Dar el Baroud date back to the **15th century**, the time of Portuguese rule. Later Moroccan sultans strengthened them.
 
-The most impressive piece is a giant **Armstrong cannon**, a 10-inch muzzle-loading gun installed in the 19th century under **Sultan Moulay Hassan I**. It weighs around 18 tonnes and could fire shells of about 180 kg several kilometres out to sea. It was part of Morocco's effort to defend its coast at a time when European powers were pressing on the country.
+The most impressive piece is a giant **Armstrong cannon**, a 10-inch muzzle-loading gun installed in the 19th century under **Sultan Moulay Hassan I**. It weighs around 18 tonnes and could fire shells of about 180 kg several kilometres out to sea ([technical details in French](https://www.vanupied.com/maroc/guide-tanger/fortifications-de-tanger-musee-militaire-et-gros-canons.html)). It was part of Morocco's effort to defend its coast at a time when European powers were pressing on the country.
 
-In 2020 a project began to turn the fort into a museum. It was carried out by the company in charge of redeveloping the Tangier Ville port area, with a budget of around 10 million dirhams. The centre opened to the public in early 2022.
+In 2020 a project began to turn the fort into a museum. It was carried out by the company in charge of redeveloping the Tangier Ville port area, with a budget of around 10 million dirhams. The centre [opened to the public in February 2022](https://leconomiste.com/article/1087670-borj-dar-el-baroud-tangiers-walls-and-military-history-come-stage).
 
 ## What's inside
 
@@ -51,8 +51,8 @@ Even if museums are not your thing, go up for the view. From the terraces you se
 
 Sources don't fully agree, so please check at the entrance.
 
-- **Hours:** the city's tourism website lists **Tuesday to Sunday, 10:00 to 18:00**. A French travel guide (updated February 2026) also says it is **closed on Monday**.
-- **Price:** the city's tourism website lists **20 dirhams for adults** and **10 dirhams for children under 15**. The same French guide reports **60 dirhams for non-Moroccan adults**.
+- **Hours:** the [city's website](https://fr.tanger.ma/sites/sites-culturels-crees-par-le-port-tanger-ville/) lists **Tuesday to Sunday, 10:00 to 18:00**. A [French travel guide](https://www.vanupied.com/maroc/guide-tanger/fortifications-de-tanger-musee-militaire-et-gros-canons.html) (updated February 2026) also says it is **closed on Monday**.
+- **Price:** the city's website lists **20 dirhams for adults** and **10 dirhams for children under 15**. The same French guide reports **60 dirhams for non-Moroccan adults**.
 
 Bring cash in dirhams. If you have just arrived and need money, our [money in Tangier](/money-in-tangier/) guide explains ATMs and exchange offices near the port.
 

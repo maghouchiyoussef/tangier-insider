@@ -40,8 +40,11 @@ Les femmes se promènent normalement à Tanger, seules ou ensemble, et c'est gé
 
 ## Numéros utiles
 
-- **Police : 19**
-- **Ambulance et pompiers : 15**
+- **Police : 190** depuis un portable (19 depuis un téléphone fixe)
+- **Ambulance et pompiers : 150** depuis un portable (15 depuis un téléphone fixe)
+- **Gendarmerie (hors de la ville) : 177**
+
+Source : [conseils aux voyageurs du gouvernement britannique (en anglais)](https://www.gov.uk/foreign-travel-advice/morocco/getting-help), consulté en décembre 2026.
 
 ## En résumé
 

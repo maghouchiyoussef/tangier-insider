@@ -17,9 +17,9 @@ If you visit Tangier, you will pass through the **Grand Socco** and the **Petit 
 
 ## The Grand Socco (Souk Barra)
 
-The Grand Socco is a large round square at the main entrance of the medina. Its official name is **Place du 9 Avril 1947**. It remembers the day Sultan Mohammed V gave a famous speech in Tangier calling for Morocco's unity and independence. For Moroccans, it is an important date.
+The Grand Socco is a large round square at the main entrance of the medina. Its official name is **Place du 9 Avril 1947**. It remembers the day Sultan Mohammed V gave a famous speech in Tangier calling for Morocco's unity and independence ([more on the name](https://www.frommers.com/destinations/tangier/attractions/grand--petit-soccos/)). For Moroccans, it is an important date.
 
-For a long time the square was an open-air market where farmers from the countryside sold fruit, vegetables and animals. In the 2000s it was redesigned into the square you see today, with a large fountain, palm trees, flower beds and benches. Families sit here in the evenings, children run around the fountain, and it is one of the best places in the city to watch daily life.
+For a long time the square was an open-air market where farmers from the countryside sold fruit, vegetables and animals. The architecture archive [Archnet](https://archnet.org/sites/9056) describes an unpaved space with a market on Thursdays and Sundays, plus storytellers and performers. It was later redesigned into the square you see today, with a large fountain, palm trees, flower beds and benches. Families sit here in the evenings, children run around the fountain, and it is one of the best places in the city to watch daily life.
 
 ### What to see around the Grand Socco
 

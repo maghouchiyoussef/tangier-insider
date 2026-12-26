@@ -40,8 +40,11 @@ As mulheres passeiam normalmente por Tânger, sozinhas ou juntas, e em geral é 
 
 ## Números úteis
 
-- **Polícia: 19**
-- **Ambulância e bombeiros: 15**
+- **Polícia: 190** a partir de um telemóvel (19 a partir de um telefone fixo)
+- **Ambulância e bombeiros: 150** a partir de um telemóvel (15 a partir de um telefone fixo)
+- **Gendarmaria (fora da cidade): 177**
+
+Fonte: [conselhos de viagem do governo britânico (em inglês)](https://www.gov.uk/foreign-travel-advice/morocco/getting-help), consultado em dezembro de 2026.
 
 ## Em resumo
 

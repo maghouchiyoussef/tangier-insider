@@ -1,7 +1,7 @@
 ---
 title: "Money in Tangier: dirhams, ATMs, exchange, cards and tipping"
 description: "Practical money guide for Tangier: how the Moroccan dirham works, how much cash you can bring, ATMs, exchange offices, card payments, the 'ryal' confusion and tipping."
-updated: 2026-12-16
+updated: 2026-12-26
 image: tangier-new-town-street
 draft: false
 ---
@@ -23,10 +23,10 @@ To see what prices mean in your currency, use our free [dirham, euro and dollar 
 
 ## How much cash can you bring in or take out?
 
-- **Dirhams:** you may bring in or take out a maximum of **2,000 MAD in Moroccan banknotes** per traveller. Moroccan news reports confirmed this limit in October 2026.
+- **Dirhams:** you may bring in or take out a maximum of **2,000 MAD in Moroccan banknotes** per traveller, according to the [Office des Changes](https://www.oc.gov.ma/fr/faq?page=6), the Moroccan foreign exchange authority.
 - **Foreign currency (euros, dollars, pounds):** you can bring it in. If you carry **100,000 MAD or more** in value (cash, traveller's cheques and similar), you must **declare it to customs** when you arrive. Keep the declaration, because it helps you take unspent foreign currency out again when you leave.
 
-These rules are set by Moroccan customs and the Office des Changes. If you are carrying large amounts, confirm the current rules before you travel.
+These rules are set by Moroccan customs and the Office des Changes, which explains them in its [official FAQ (in French)](https://www.oc.gov.ma/fr/faq?page=6). If you are carrying large amounts, confirm the current rules before you travel.
 
 ## Where to get dirhams
 
@@ -118,7 +118,9 @@ Tangier is generally safe, but busy places attract pickpockets. Our [Is Tangier 
 
 - **Spend or change your dirhams** before you leave. You can take out a maximum of 2,000 MAD in notes.
 - **Keep your exchange receipts** if you want to change dirhams back at a bank or exchange office.
-- The rules on how much you can change back can change. Check at the exchange counter before your departure day.
+- **At the airport or port**, exchange counters can change back up to **2,000 MAD per passport** when you show your ticket or boarding pass.
+- **Elsewhere**, visitors without a customs declaration can change back up to **20,000 MAD** with an exchange receipt in their name from the last six months. Both rules are in the [Office des Changes FAQ](https://www.oc.gov.ma/fr/faq?page=6).
+- Rules can change, so check at the exchange counter before your departure day.
 
 ## Quick answers
 

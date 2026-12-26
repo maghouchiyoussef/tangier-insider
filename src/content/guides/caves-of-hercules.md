@@ -1,7 +1,7 @@
 ---
 title: "Caves of Hercules, Tangier: entry fee, hours and how to get there"
 description: "A local's guide to the Caves of Hercules near Tangier: the Africa-shaped opening, the legend, ticket price, opening hours, getting there by taxi or bus, and what to combine it with."
-updated: 2026-12-16
+updated: 2026-12-26
 image: cap-spartel-coast
 draft: false
 ---
@@ -37,12 +37,12 @@ These are legends, not history, but they are part of why the caves feel special 
 
 Sources disagree a little, so treat these as a guide and check at the gate.
 
-- **Price for foreign visitors:** about **80 dirhams** per adult (a French travel guide updated in February 2026 and an online ticket site both list 80 dirhams).
-- **Price for Moroccans and residents:** much lower. Sources list between 10 and 30 dirhams.
-- **Children:** one booking site lists 40 dirhams for children under 12, and free entry for young children. Check at the gate.
+- **Price for foreign visitors:** about **80 dirhams** per adult ([French travel guide](https://www.vanupied.com/maroc/guide-tanger/grotte-d-hercule-a-tanger.html); [another guide](https://cityvoyagerhub.com/en/local-culture/hercules-caves-from-tangier-visit/) reports the same price from the Ministry of Culture's ticket page).
+- **Price for Moroccans and residents:** much lower. The same two guides list 10 and 30 dirhams for adults.
+- **Children:** 40 dirhams for foreign children aged 7 to 13, and 10 dirhams for Moroccan or resident children of the same age, according to the second guide.
 - **Hours:** generally every day from about **09:00 to 17:00 or 18:00**, with small seasonal changes.
 
-Pay in cash, in dirhams. There is no need to book online. Online ticket sites add a service fee on top of the gate price. Use our [dirham converter](/dirham-converter/) if you want to see the amount in your currency.
+Pay in cash, in dirhams. You can buy at the gate. The Ministry of Culture also has an [online ticket platform that includes the caves](https://fr.le360.ma/culture/le-ministere-de-la-culture-lance-une-billetterie-en-ligne-pour-les-monuments-historiques_SOAVWPA5IJA4PLW27B4MQ7OLBI/). Use our [dirham converter](/dirham-converter/) if you want to see the amount in your currency.
 
 ## How long does the visit take?
 

@@ -1,7 +1,7 @@
 ---
 title: "Cap Spartel lighthouse: where the Atlantic meets the Mediterranean"
 description: "Visit Cap Spartel near Tangier: the 1864 lighthouse, the maritime museum and garden, opening hours, ticket prices, how to get there and the best time for sunset."
-updated: 2026-12-16
+updated: 2026-12-26
 image: cap-spartel-lighthouse
 draft: false
 ---
@@ -17,7 +17,7 @@ It is about 12 to 14 km west of the city centre, a short drive through pine and 
 
 ## A short history of the lighthouse
 
-The Strait of Gibraltar has always been a dangerous passage for ships, with strong currents, fog and rocks. In the 19th century, many ships were lost along this coast.
+The Strait of Gibraltar has always been a dangerous passage for ships, with strong currents, fog and rocks. In the 19th century, many ships were lost along this coast. The main dates below are on the [official lighthouse history page](https://www.lecapspartel.com/phare-du-cap-spartel).
 
 - **1861:** Work began on a lighthouse at Cap Spartel, designed by a French engineer, Léonce Reynaud.
 - **1864:** The light was switched on for the first time, on 15 October 1864, using oil lamps. It was built under Sultan Mohammed IV.
@@ -58,7 +58,7 @@ There is a restaurant inside the lighthouse grounds, and several cafés and smal
 
 ## Opening hours and ticket prices
 
-The official Cap Spartel website (lecapspartel.com), checked on 16 December 2026, lists:
+The [official hours and prices page](https://www.lecapspartel.com/horaire-et-tarifs), checked on 26 December 2026, lists:
 
 - **Hours:** every day, **08:30 to 23:30**.
 - **Prices for Moroccan and foreign residents over 6:** 50 dirhams for the museum and park, or the museum, park and lighthouse.

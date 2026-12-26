@@ -36,7 +36,7 @@ A typical breakfast in a local café is simple and cheap:
 
 If there is one snack that belongs to Tangier, it is **kalinti** (also written *calentica* or *caliente*). It is a hot, soft slice made from **chickpea flour, water, oil, salt and cumin**, baked in large trays. Sellers cut it into squares and sprinkle it with salt and cumin. Many locals eat it inside a piece of bread.
 
-The name comes from the Spanish word for "hot", because it must be eaten hot. Its history in Tangier is linked to the city's old Jewish community, who spoke a form of Spanish. A similar dish exists in Gibraltar, just across the strait.
+The name comes from the Spanish word for "hot", because it must be eaten hot. Its history in Tangier is linked to the city's old Jewish community, who spoke a form of Spanish. A similar dish, [calentita, exists in Gibraltar](https://www.vittlesmagazine.com/p/so-much-more-than-britain-in-the), just across the strait. You can read more about its [Tangier origins on Wikipedia](https://en.wikipedia.org/wiki/Caliente_(dish)).
 
 You will find kalinti sold from carts and small shops in the medina and in local neighbourhoods, usually in the afternoon. It is one of the cheapest things you can eat in the city, usually just a few dirhams for a piece.
 

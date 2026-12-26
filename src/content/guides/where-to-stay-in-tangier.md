@@ -113,7 +113,7 @@ The redeveloped port area between the medina and the beach has new apartments, a
 
 The train station is east of the centre, near the beach road. There are hotels and apartments around it.
 
-**Good for:** an early [Al Boraq train](/tangier-train-al-boraq/) to Rabat or Casablanca, or a late arrival on the airport bus, which ends at the station.
+**Good for:** an early [Al Boraq train](/tangier-train-al-boraq/) to Rabat or Casablanca, or a late arrival on the airport bus, which [ends at the station](https://www.bladi.net/bus-aeroport-tanger-prix,108710.html).
 
 ## Outside the city: Cap Spartel and the Atlantic
 

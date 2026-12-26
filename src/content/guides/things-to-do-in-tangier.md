@@ -111,7 +111,7 @@ The headland where the Mediterranean meets the Atlantic, with a lighthouse. Walk
 </figure>
 
 ### Caves of Hercules
-Sea caves with a famous opening shaped like Africa, near Cap Spartel. There is a small entrance fee; there's no official website with current hours or prices, so check on site.
+Sea caves with a famous opening shaped like Africa, near Cap Spartel. Entry is about 80 MAD for foreign adults. See our [Caves of Hercules guide](/caves-of-hercules/) for prices, hours and sources.
 
 ### Achakar beach
 A long Atlantic beach close to the caves, nice for a walk after visiting them.

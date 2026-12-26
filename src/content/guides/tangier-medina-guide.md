@@ -12,7 +12,7 @@ Compared to the medinas of Fes or Marrakech, Tangier's is smaller and easier to 
 
 <figure>
 <img src="/images/tangier-medina-street.webp" width="900" height="1600" alt="A pedestrian street in Tangier's medina with shops, a hotel sign and a restaurant" loading="lazy" decoding="async" />
-<figcaption>A street in the medina. Photo: Tangier Insider</figcaption>
+<figcaption>A street in the medina. Photo: Pexels</figcaption>
 </figure>
 
 ## How the medina is laid out
@@ -53,7 +53,7 @@ After about 5 minutes you arrive at the Petit Socco. Stop for a mint tea at one 
 
 ### 4. The American Legation (optional detour)
 
-From the Grand Socco side of the medina, signs lead to the **Tangier American Legation Museum**, the first property the United States owned abroad. It is a beautiful building with a museum about Tangier's international past. Hours and prices are in our [things to do in Tangier](/things-to-do-in-tangier/) guide.
+From the Grand Socco side of the medina, signs lead to the **Tangier American Legation Museum**, the first property the United States owned abroad ([official website](https://legation.org/about-contact-info)). It is a beautiful building with a museum about Tangier's international past. Hours and prices are in our [things to do in Tangier](/things-to-do-in-tangier/) guide.
 
 ### 5. Down to the walls above the port
 
@@ -61,7 +61,7 @@ From the Petit Socco, follow the lanes down towards the sea. You reach the old w
 
 ### 6. Up to the Kasbah
 
-Now the climb. Follow the lanes uphill, keeping the sea on your right. You will reach the **Kasbah square**, with the **Kasbah Museum** in the old sultan's palace (Dar el Makhzen). This is the highest part of the medina.
+Now the climb. Follow the lanes uphill, keeping the sea on your right. You will reach the **Kasbah square**, with the **Kasbah Museum** in the old sultan's palace (Dar el Makhzen). Check the days on the [national museums website](https://fnm.ma/museums/28), as it usually closes on Tuesdays. This is the highest part of the medina.
 
 ### 7. Borj En-Naam and the Ibn Battuta exhibition
 

@@ -1,7 +1,7 @@
 ---
 title: "Ibn Battuta Museum in Tangier: Borj En-Naam and the traveler's tomb"
 description: "Visit the Ibn Battuta exhibition space at Borj En-Naam in Tangier's Kasbah: what's inside, hours, ticket prices, how to find it and the story of his tomb."
-updated: 2026-12-16
+updated: 2026-12-26
 image: tangier-kasbah-walls-port-view
 draft: false
 ---
@@ -39,7 +39,7 @@ A common mix-up: some websites say the museum is in **Borj Dar el Baroud**. That
 - **From the Grand Socco:** It takes about 15 to 20 minutes uphill through the medina. The lanes are steep and some are dead ends, so an offline map helps.
 - **By taxi:** A petit taxi can drop you near Bab Kasbah, the main Kasbah gate. You walk the last few minutes.
 
-The address used by the city's tourism website is 61 Rue Riad Sultan, which is the same street as the well-known Riad Sultan area of the Kasbah.
+The address used by the [city's website](https://fr.tanger.ma/sites/sites-culturels-crees-par-le-port-tanger-ville/) is 61 Rue Riad Sultan, which is the same street as the well-known Riad Sultan area of the Kasbah.
 
 ## What's inside
 
@@ -58,10 +58,10 @@ The fort itself is part of the visit. From the walls you can look across the wat
 
 ## Opening hours and ticket prices
 
-Information about this museum differs between sources, so please check at the door.
+Even the official sources differ, so please check at the door.
 
-- **Hours:** The city's tourism website lists **Tuesday to Sunday, 10:00 to 18:00**, closed Monday. Some travel guides list daily opening from 08:00 to 18:00.
-- **Price:** The city's tourism website lists **20 dirhams for adults** and **10 dirhams for children under 15**. A French travel guide updated in January 2026 lists **50 dirhams for non-resident foreign visitors**.
+- **Hours:** The [city's website](https://fr.tanger.ma/sites/sites-culturels-crees-par-le-port-tanger-ville/) lists **Tuesday to Sunday, 10:00 to 18:00**. The [museum's own website](https://www.borj-enaam.com/) lists **every day, 08:00 to 18:00**. To be safe, go between 10:00 and 18:00 and avoid Monday.
+- **Price:** Both websites list **20 dirhams for adults** and **10 dirhams for children** (under 15 on the city's website). A [French travel guide](https://www.vanupied.com/maroc/guide-tanger/musee-ibn-battouta-a-tanger-celebre-explorateur-du-14e-siecle.html) updated in January 2026 lists **50 dirhams for non-resident foreign visitors**.
 
 My advice: bring at least 50 dirhams in cash per adult, and you will be covered either way. Card payment is not guaranteed at small museums in Tangier. If you need to work out what that is in your currency, use our [dirham converter](/dirham-converter/).
 
@@ -115,7 +115,7 @@ Sources list between 20 and 50 dirhams per adult. Bring cash and check at the en
 
 ### Is it open on Monday?
 
-The city's website lists it as closed on Monday. Check before you go.
+The city's website lists Tuesday to Sunday only, but the museum's own website says it opens every day. Check before you go.
 
 ## More from Tangier
 
