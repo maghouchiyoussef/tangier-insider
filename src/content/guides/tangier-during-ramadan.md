@@ -27,7 +27,7 @@ Sunset in Tangier is at about **18:00** when the month starts and about **18:25*
 | Morning and midday | Quieter streets. Many local cafés and restaurants are closed. |
 | Before sunset | Shops full, taxis full, traffic jams. |
 | Sunset (*ftour*) | The streets are empty. Almost everyone is eating. |
-| Late evening | The city fills up again, especially the seafront. |
+| After the *Isha* prayer | The city fills up again: the corniche, Merkala and the old medina. |
 
 ## Where to eat during the day
 
@@ -41,7 +41,7 @@ For dishes and usual prices, see [what to eat in Tangier](/food-in-tangier/).
 
 ## Break the fast with everyone else
 
-*Ftour* is the meal at sunset, and it is the part of Ramadan I'd tell you not to miss. Many mid-range restaurants serve it to a full room. We go there to break our fast too, and visitors are welcome to come in and eat with everyone else.
+*Ftour* is the meal at sunset. Many mid-range restaurants serve it, and they fill up with people who have been fasting all day and come to break the fast together. The atmosphere is lovely. We go there to break our fast too, and visitors are welcome to come in and eat with everyone else.
 
 - **Arrive before sunset** and ask about the menu and the price before you sit down.
 - **Wait for the call to prayer.** The people around you haven't eaten all day.
@@ -58,10 +58,11 @@ Right after the call to prayer, there is almost nobody outside. It isn't a sign 
 
 ## After dinner: the best part of the day
 
-Later in the evening, the city fills up again. The seafront and the main streets are busy, and people go out in groups and with their families. Most go to:
+Later in the evening, especially after the *Isha* prayer (the night prayer), the city fills up again and stays lively. This is when Tangier is at its best during Ramadan. Most people go to:
 
-- **The beach and the seafront**, for a walk.
-- **The markets and the medina.** Our [Grand Socco and Petit Socco guide](/grand-socco-petit-socco/) explains how to get between the two squares.
+- **The corniche and the beach**, for a walk by the sea.
+- **Merkala**, the seafront road below the Marshan, which is also nice at this time.
+- **The old medina and the markets**, busy and full of atmosphere. Our [Grand Socco and Petit Socco guide](/grand-socco-petit-socco/) explains how to get between the two squares.
 - **The cinema.** Tangier has several, including two Megarama cinemas, one of them in [Tanger City Mall](https://fr.le360.ma/culture/cinema-et-de-deux-multiplexes-pour-tanger-deux-185094/).
 
 ## The mistake visitors make
@@ -96,7 +97,7 @@ Yes. Many mid-range restaurants serve one, and visitors are welcome.
 
 ### Is Tangier boring during Ramadan?
 
-By day it is calm. After dinner, the seafront and the main streets are busy.
+By day it is calm. At night, the corniche, Merkala and the old medina are lively.
 
 ### Does Morocco change its clocks for Ramadan?
 
