@@ -77,9 +77,9 @@ The easiest way. It takes about 20 to 25 minutes from the city centre.
 - Many visitors combine Cap Spartel with the [Caves of Hercules](/caves-of-hercules/), which are about 5 minutes further south by car. If you want the driver to wait, agree the total price and waiting time at the start.
 - Ride apps such as inDrive also work in Tangier.
 
-### By the tourist bus
+### The tourist bus is suspended
 
-The City Tour hop-on hop-off bus goes to Cap Spartel. Prices are listed in our [things to do in Tangier](/things-to-do-in-tangier/) guide. Check the current timetable, especially in winter.
+The City Tour hop-on hop-off bus used to come here, but the service was [reported as temporarily suspended in October 2026](https://bbktours.com/fr/bus-touristique-tanger/), and its website was offline when we checked on 26 December 2026. Take a taxi instead.
 
 ### By car
 

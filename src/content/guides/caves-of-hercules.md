@@ -62,9 +62,9 @@ The easiest way for most visitors. The drive takes about 20 to 30 minutes from t
 
 Our [Is Tangier safe?](/is-tangier-safe/) guide explains the difference between petit taxis and grand taxis.
 
-### By the tourist bus
+### The tourist bus is suspended
 
-The hop-on hop-off City Tour bus runs a route out to Cap Spartel and the caves. Ticket prices are in our [things to do in Tangier](/things-to-do-in-tangier/) guide. This is a good option if you don't want to deal with taxi prices, but check the current timetable, as the service can be reduced outside the summer season.
+The City Tour hop-on hop-off bus used to come here, but the service was [reported as temporarily suspended in October 2026](https://bbktours.com/fr/bus-touristique-tanger/), and its website was offline when we checked on 26 December 2026. Take a taxi instead.
 
 ### By car
 

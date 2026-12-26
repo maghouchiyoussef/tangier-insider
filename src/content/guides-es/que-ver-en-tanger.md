@@ -79,26 +79,11 @@ La marina moderna junto al puerto de la ciudad, con yates, un paseo junto al agu
 
 ## Fuera de la ciudad
 
-### Lo más fácil: el autobús turístico
-El autobús turístico rojo [City Tour Tanger](https://tanger.city-tour.com/en/) llega hasta el **Cabo Espartel** y da la vuelta a toda la ciudad. Según su web oficial, el **billete de 48 horas** incluye **2 rutas** y **más de 20 paradas**, con audioguía en 8 idiomas y wifi gratis a bordo. Puedes subir y bajar tantas veces como quieras. Las opiniones de viajeros citadas en la web oficial describen una línea por la medina y la ciudad moderna y otra por la costa, con parada en la estación de tren: útil si llegas en tren.
-
-Precios oficiales del **billete de 48 horas** (consultados en noviembre de 2026):
-
-<div class="table-scroll">
-
-| Billete | Precio |
-|---|---|
-| Adulto (15+) | **130 MAD** |
-| Niño (6–14) | **60 MAD** |
-| Niño (0–5) | **Gratis** |
-| Discapacidad (+33 %) | **60 MAD** |
-
-</div>
-
-Los ciudadanos marroquíes tienen un billete "nacional" más barato (80 MAD adultos). Comprueba los precios actuales en la [web oficial](https://tanger.city-tour.com/en/) antes de comprar.
+### El autobús turístico está suspendido
+El autobús rojo City Tour Tanger llegaba hasta el Cabo Espartel y las Cuevas de Hércules. Cuando lo comprobamos, el 26 de diciembre de 2026, su web oficial no funcionaba, y una [empresa local de excursiones informó en octubre de 2026](https://bbktours.com/fr/bus-touristique-tanger/) de que el servicio estaba suspendido temporalmente. No organices tu día contando con él. Coge un **taxi** y acuerda el precio antes de subir.
 
 ### Cabo Espartel
-El cabo donde el Mediterráneo se encuentra con el Atlántico, con su faro. Pasear por el cabo es gratis. Sin coche, lo más fácil es el autobús turístico o un taxi (acuerda el precio antes).
+El cabo donde el Mediterráneo se encuentra con el Atlántico, con su faro. Pasear por el cabo es gratis. Sin coche, lo más fácil es un taxi (acuerda el precio antes).
 
 <figure>
 <img src="/images/cap-spartel-lighthouse.webp" width="1600" height="1067" alt="El faro del Cabo Espartel rodeado de palmeras y jardines" loading="lazy" decoding="async" />

@@ -79,26 +79,11 @@ La marina moderne à côté du port de la ville, avec ses yachts, une promenade 
 
 ## Hors de la ville
 
-### Le plus simple : le bus touristique
-Le bus touristique rouge [City Tour Tanger](https://tanger.city-tour.com/en/) va jusqu'au **cap Spartel** et fait le tour de toute la ville. Selon son site officiel, le **billet 48 heures** comprend **2 circuits** et **plus de 20 arrêts**, avec audioguide en 8 langues et wifi gratuit à bord. Vous pouvez monter et descendre autant que vous voulez. Les avis de voyageurs cités sur le site officiel décrivent une ligne par la médina et la ville moderne et une autre par la côte, avec un arrêt à la gare : pratique si vous arrivez en train.
-
-Prix officiels du **billet 48 heures** (consultés en novembre 2026) :
-
-<div class="table-scroll">
-
-| Billet | Prix |
-|---|---|
-| Adulte (15+) | **130 MAD** |
-| Enfant (6–14) | **60 MAD** |
-| Enfant (0–5) | **Gratuit** |
-| Handicap (+33 %) | **60 MAD** |
-
-</div>
-
-Les citoyens marocains ont un billet « national » moins cher (80 MAD adulte). Vérifiez les prix actuels sur le [site officiel](https://tanger.city-tour.com/en/) avant d'acheter.
+### Le bus touristique est suspendu
+Le bus rouge City Tour Tanger allait jusqu'au cap Spartel et aux grottes d'Hercule. Lors de notre vérification, le 26 décembre 2026, son site officiel était hors ligne, et une [agence locale signalait en octobre 2026](https://bbktours.com/fr/bus-touristique-tanger/) que le service était temporairement suspendu. Ne comptez pas dessus. Prenez un **taxi** et convenez du prix avant de monter.
 
 ### Cap Spartel
-Le cap où la Méditerranée rencontre l'Atlantique, avec son phare. Se promener au cap est gratuit. Sans voiture, le plus simple est le bus touristique ou un taxi (convenez du prix avant).
+Le cap où la Méditerranée rencontre l'Atlantique, avec son phare. Se promener au cap est gratuit. Sans voiture, le plus simple est un taxi (convenez du prix avant).
 
 <figure>
 <img src="/images/cap-spartel-lighthouse.webp" width="1600" height="1067" alt="Le phare du cap Spartel entouré de palmiers et de jardins" loading="lazy" decoding="async" />

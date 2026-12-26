@@ -79,26 +79,11 @@ A marina moderna junto ao porto da cidade, com iates, um passeio à beira da ág
 
 ## Fora da cidade
 
-### O mais fácil: o autocarro turístico
-O autocarro turístico vermelho [City Tour Tanger](https://tanger.city-tour.com/en/) vai até ao **Cabo Espartel** e dá a volta a toda a cidade. Segundo o site oficial, o **bilhete de 48 horas** inclui **2 percursos** e **mais de 20 paragens**, com audioguia em 8 línguas e wifi grátis a bordo. Pode subir e descer as vezes que quiser. As opiniões de viajantes citadas no site oficial descrevem uma linha pela medina e pela cidade moderna e outra pela costa, com paragem na estação de comboios: útil se chegar de comboio.
-
-Preços oficiais do **bilhete de 48 horas** (consultados em novembro de 2026):
-
-<div class="table-scroll">
-
-| Bilhete | Preço |
-|---|---|
-| Adulto (15+) | **130 MAD** |
-| Criança (6–14) | **60 MAD** |
-| Criança (0–5) | **Grátis** |
-| Deficiência (+33%) | **60 MAD** |
-
-</div>
-
-Os cidadãos marroquinos têm um bilhete "nacional" mais barato (80 MAD adulto). Confirme os preços atuais no [site oficial](https://tanger.city-tour.com/en/) antes de comprar.
+### O autocarro turístico está suspenso
+O autocarro vermelho City Tour Tanger ia até ao Cabo Espartel e às Grutas de Hércules. Quando verificámos, a 26 de dezembro de 2026, o site oficial estava offline, e uma [empresa local de passeios informou em outubro de 2026](https://bbktours.com/fr/bus-touristique-tanger/) que o serviço estava temporariamente suspenso. Não conte com ele. Apanhe um **táxi** e combine o preço antes de entrar.
 
 ### Cabo Espartel
-O cabo onde o Mediterrâneo encontra o Atlântico, com o seu farol. Passear no cabo é grátis. Sem carro, o mais fácil é o autocarro turístico ou um táxi (combine o preço antes).
+O cabo onde o Mediterrâneo encontra o Atlântico, com o seu farol. Passear no cabo é grátis. Sem carro, o mais fácil é um táxi (combine o preço antes).
 
 <figure>
 <img src="/images/cap-spartel-lighthouse.webp" width="1600" height="1067" alt="O farol do Cabo Espartel rodeado de palmeiras e jardins" loading="lazy" decoding="async" />
