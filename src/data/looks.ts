@@ -21,6 +21,7 @@ export const looks: Record<string, Look> = {
   'tangier-airport-to-city': { color: '#2d4a6e', photos: ['tangier-new-town-street', 'tangier-ville-station-area', 'tangier-corniche-beach'] },
   'where-to-stay-in-tangier': { color: '#3d5a3a', photos: ['tangier-medina-rooftops', 'tanja-marina-bay', 'tangier-corniche-beach'] },
   'food-in-tangier': { color: '#9a5b1c', photos: ['moroccan-mint-tea', 'petit-socco-night', 'cafe-hafa-sign-1921'] },
+  'tangier-during-ramadan': { color: '#3a2d5c', photos: ['petit-socco-night', 'merkala-seafront-sunset', 'moroccan-mint-tea'] },
   'money-in-tangier': { color: '#2f5e3f', photos: ['tangier-new-town-street', 'tangier-medina-street', 'moroccan-mint-tea'] },
 };
 
