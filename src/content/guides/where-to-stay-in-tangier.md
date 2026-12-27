@@ -96,7 +96,7 @@ The Marshan is a quiet residential area on the cliffs west of the Kasbah. It is 
 East of the port, the long beach of Tangier's bay curves towards **Malabata**. Along this road (the corniche, Avenue Mohammed VI) you find large hotels, resorts, apartment buildings, cafés and restaurants facing the sea.
 
 <figure>
-<img src="/images/tangier-seafront-malabata-dusk.webp" width="960" height="480" alt="Tangier seafront road at dusk with palm trees, the promenade and the sea" loading="lazy" decoding="async" />
+<img src="/images/tangier-seafront-malabata-dusk.webp" width="960" height="1280" alt="Tangier seafront road at dusk with palm trees, the promenade and the sea" loading="lazy" decoding="async" />
 <figcaption>The seafront road at the end of the day. Photo: Tangier Insider</figcaption>
 </figure>
 
@@ -112,7 +112,7 @@ East of the port, the long beach of Tangier's bay curves towards **Malabata**. A
 - In summer, the beach and the road are very busy.
 
 <figure>
-<img src="/images/barcelo-tanger-seafront.webp" width="960" height="860" alt="Barceló Tanger hotel with blue and white balconies and palm trees on the seafront" loading="lazy" decoding="async" />
+<img src="/images/barcelo-tanger-seafront.webp" width="960" height="1280" alt="Barceló Tanger hotel with blue and white balconies and palm trees on the seafront" loading="lazy" decoding="async" />
 <figcaption>The Barceló Tanger, one of the large hotels on the seafront road. Photo: Tangier Insider</figcaption>
 </figure>
 
@@ -129,7 +129,7 @@ The redeveloped port area between the medina and the beach has new apartments, a
 The train station is east of the centre, near the beach road. There are hotels and apartments around it.
 
 <figure>
-<img src="/images/tangier-station-avenue.webp" width="960" height="760" alt="Wide avenue with palm trees, office towers and hotels near Tangier Ville train station" loading="lazy" decoding="async" />
+<img src="/images/tangier-station-avenue.webp" width="960" height="1280" alt="Wide avenue with palm trees, office towers and hotels near Tangier Ville train station" loading="lazy" decoding="async" />
 <figcaption>The area around Tangier Ville train station. Photo: Tangier Insider</figcaption>
 </figure>
 

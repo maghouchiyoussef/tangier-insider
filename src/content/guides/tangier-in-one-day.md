@@ -89,7 +89,7 @@ Get a quick snack, then choose:
 With half a day more, add the [Villa Harris Museum](/villa-harris-museum/) and its gardens in Malabata.
 
 <figure>
-<img src="/images/tangier-corniche-sunset.webp" width="960" height="480" alt="Tangier corniche at sunset with palm trees, the beach and a cruise ship in the bay" loading="lazy" decoding="async" />
+<img src="/images/tangier-corniche-sunset.webp" width="960" height="1280" alt="Tangier corniche at sunset with palm trees, the beach and a cruise ship in the bay" loading="lazy" decoding="async" />
 <figcaption>The corniche at sunset. Photo: Tangier Insider</figcaption>
 </figure>
 

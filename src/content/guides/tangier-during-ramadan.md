@@ -66,7 +66,7 @@ Later in the evening, especially after the *Isha* prayer (the night prayer), the
 - **The cinema.** Tangier has several, including two Megarama cinemas, one of them in [Tanger City Mall](https://fr.le360.ma/culture/cinema-et-de-deux-multiplexes-pour-tanger-deux-185094/).
 
 <figure>
-<img src="/images/tangier-corniche-sunset.webp" width="960" height="480" alt="Tangier corniche at sunset with palm trees, the beach and a cruise ship in the bay" loading="lazy" decoding="async" />
+<img src="/images/tangier-corniche-sunset.webp" width="960" height="1280" alt="Tangier corniche at sunset with palm trees, the beach and a cruise ship in the bay" loading="lazy" decoding="async" />
 <figcaption>The corniche at sunset (photo taken outside Ramadan). Photo: Tangier Insider</figcaption>
 </figure>
 

@@ -67,7 +67,7 @@ Tangier has many pastry shops, from traditional Moroccan sweets to French-style 
 - **Briouats:** small fried pastries, sweet with almonds and honey or savoury with meat or cheese.
 
 <figure>
-<img src="/images/tangier-pastry-window.webp" width="860" height="860" alt="Lit shop window in the Tangier medina with trays of Moroccan pastries made with almonds, pistachio and honey" loading="lazy" decoding="async" />
+<img src="/images/tangier-pastry-window.webp" width="960" height="1280" alt="Lit shop window in the Tangier medina with trays of Moroccan pastries made with almonds, pistachio and honey" loading="lazy" decoding="async" />
 <figcaption>A pastry shop window in the medina. Photo: Tangier Insider</figcaption>
 </figure>
 

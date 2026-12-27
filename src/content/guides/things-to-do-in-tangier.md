@@ -50,7 +50,7 @@ Open **Monday to Friday, 10:00–13:00 and 15:00–17:00** (weekends for groups 
 A white villa in a large garden in Malabata, once the home of a British journalist and now a museum of art in Morocco. Open **10:00–18:00, closed Tuesday**. Entry: **20 MAD**. See our [Villa Harris guide](/villa-harris-museum/).
 
 <figure>
-<img src="/images/villa-harris-museum.webp" width="850" height="640" alt="White Villa Harris Museum in Tangier with palm trees and a blue sky" loading="lazy" decoding="async" />
+<img src="/images/villa-harris-museum.webp" width="960" height="1280" alt="White Villa Harris Museum in Tangier with palm trees and a blue sky" loading="lazy" decoding="async" />
 <figcaption>Villa Harris Museum, in Malabata. Photo: Tangier Insider</figcaption>
 </figure>
 

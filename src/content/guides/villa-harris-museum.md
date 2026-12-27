@@ -11,7 +11,7 @@ draft: false
 The Villa Harris is a white villa in a large garden, close to the beach in **Malabata**. A British journalist built it, a casino owner bought it, a holiday club used it, and then it was left to fall apart. Today it's one of Tangier's national museums, and one of the calmest places in the city.
 
 <figure>
-<img src="/images/villa-harris-museum.webp" width="850" height="640" alt="White Villa Harris Museum in Tangier with palm trees and a blue sky" loading="lazy" decoding="async" />
+<img src="/images/villa-harris-museum.webp" width="960" height="1280" alt="White Villa Harris Museum in Tangier with palm trees and a blue sky" loading="lazy" decoding="async" />
 <figcaption>The villa and the panels that tell its story. Photo: Tangier Insider</figcaption>
 </figure>
 
@@ -35,7 +35,7 @@ These are the details on the signs at the entrance, photographed in December 202
 Hours can change during Ramadan and on public holidays. See [Tangier during Ramadan](/tangier-during-ramadan/).
 
 <figure>
-<img src="/images/villa-harris-entrance.webp" width="960" height="1000" alt="Arched entrance of the Villa Harris Museum with its name in stone and signs showing hours and prices" loading="lazy" decoding="async" />
+<img src="/images/villa-harris-entrance.webp" width="960" height="1280" alt="Arched entrance of the Villa Harris Museum with its name in stone and signs showing hours and prices" loading="lazy" decoding="async" />
 <figcaption>The entrance, with the hours and prices on the left. Photo: Tangier Insider</figcaption>
 </figure>
 
@@ -55,7 +55,7 @@ It was more than a home. Harris received politicians, diplomats and writers here
 Four panels outside tell this story in Arabic and French, so have a look at them before you go in.
 
 <figure>
-<img src="/images/villa-harris-garden-panels.webp" width="960" height="1000" alt="Information panels in front of the lawn, palm trees and gardens of Villa Harris" loading="lazy" decoding="async" />
+<img src="/images/villa-harris-garden-panels.webp" width="960" height="1280" alt="Information panels in front of the lawn, palm trees and gardens of Villa Harris" loading="lazy" decoding="async" />
 <figcaption>History panels at the edge of the garden. Photo: Tangier Insider</figcaption>
 </figure>
 
@@ -69,7 +69,7 @@ The permanent collection follows [the history of art in Morocco in four sections
 Look up as well as at the walls: the carved wooden ceiling at the entrance is worth a minute on its own.
 
 <figure>
-<img src="/images/villa-harris-carved-ceiling.webp" width="960" height="560" alt="Carved wooden ceiling and brass lamp at the entrance of the Villa Harris Museum" loading="lazy" decoding="async" />
+<img src="/images/villa-harris-carved-ceiling.webp" width="960" height="1280" alt="Carved wooden ceiling and brass lamp at the entrance of the Villa Harris Museum" loading="lazy" decoding="async" />
 <figcaption>The carved ceiling at the entrance. Photo: Tangier Insider</figcaption>
 </figure>
 

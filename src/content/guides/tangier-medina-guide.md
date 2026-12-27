@@ -82,7 +82,7 @@ If you have only one day, our [Tangier in one day](/tangier-in-one-day/) itinera
 - **History of many faiths:** Tangier's medina has churches and old synagogues, a reminder of the city's mixed past.
 
 <figure>
-<img src="/images/medina-exchange-street-dusk.webp" width="960" height="815" alt="Old white buildings, jewellery shop and exchange offices in the Tangier medina at dusk" loading="lazy" decoding="async" />
+<img src="/images/medina-exchange-street-dusk.webp" width="960" height="1280" alt="Old white buildings, jewellery shop and exchange offices in the Tangier medina at dusk" loading="lazy" decoding="async" />
 <figcaption>The medina at dusk, when the shop lights come on. Photo: Tangier Insider</figcaption>
 </figure>
 
