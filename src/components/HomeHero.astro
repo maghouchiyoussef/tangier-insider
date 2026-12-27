@@ -1,0 +1,98 @@
+---
+// Big photo slider on top of the home pages. Text sits beside the photo on wide screens
+// and over it on phones. Arrows, thumbnails, swipe and a pause button; still for reduced motion.
+import type { Lang } from '../data/i18n';
+export type HeroSlide = { kicker: string; title: string; text: string; href: string; cta: string; photo: string; focus?: string };
+interface Props { slides: HeroSlide[]; lang: Lang; label: string }
+const { slides, lang, label } = Astro.props;
+const words = {
+  en: { prev: 'Previous slide', next: 'Next slide', pause: 'Pause slides', play: 'Play slides', show: 'Show slide' },
+  es: { prev: 'Anterior', next: 'Siguiente', pause: 'Pausar', play: 'Reproducir', show: 'Ver diapositiva' },
+  fr: { prev: 'Précédent', next: 'Suivant', pause: 'Mettre en pause', play: 'Lire', show: 'Afficher la diapositive' },
+  pt: { prev: 'Anterior', next: 'Seguinte', pause: 'Pausar', play: 'Reproduzir', show: 'Mostrar diapositivo' },
+}[lang];
+---
+<section class="hero" aria-roledescription="carousel" aria-label={label} data-pause={words.pause} data-play={words.play}>
+  <div class="hero-slides">
+    {slides.map((s, i) => (
+      <div class:list={['hero-slide', { 'is-active': i === 0 }]} role="group" aria-roledescription="slide" aria-label={`${i + 1} / ${slides.length}`} aria-hidden={i === 0 ? undefined : 'true'}>
+        <div class="hero-photo">
+          <img src={`/images/${s.photo}.webp`} alt="" style={s.focus ? `object-position: ${s.focus}` : undefined}
+            loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} decoding="async" />
+        </div>
+        <div class="hero-text">
+          <p class="kicker">{s.kicker}</p>
+          {i === 0 ? <h1>{s.title}</h1> : <h2>{s.title}</h2>}
+          <p class="hero-sub">{s.text}</p>
+          <a class="btn" href={s.href} tabindex={i === 0 ? undefined : '-1'}>{s.cta}</a>
+        </div>
+      </div>
+    ))}
+  </div>
+  <div class="hero-controls">
+    <div class="hero-thumbs">
+      {slides.map((s, i) => (
+        <button type="button" class:list={['hero-thumb', { 'is-active': i === 0 }]} aria-label={`${words.show} ${i + 1}: ${s.title}`} aria-current={i === 0 ? 'true' : undefined}>
+          <img src={`/images/${s.photo}.webp`} alt="" loading="lazy" decoding="async" />
+        </button>
+      ))}
+    </div>
+    <div class="hero-buttons">
+      <button type="button" class="round-btn" data-hero="toggle" aria-label={words.pause}><span aria-hidden="true">❚❚</span></button>
+      <button type="button" class="round-btn" data-hero="prev" aria-label={words.prev}><span aria-hidden="true">←</span></button>
+      <button type="button" class="round-btn" data-hero="next" aria-label={words.next}><span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+</section>
+
+<script>
+  const root = document.querySelector<HTMLElement>('.hero');
+  if (root) {
+    const slides = [...root.querySelectorAll<HTMLElement>('.hero-slide')];
+    const thumbs = [...root.querySelectorAll<HTMLButtonElement>('.hero-thumb')];
+    const toggle = root.querySelector<HTMLButtonElement>('[data-hero="toggle"]')!;
+    let current = 0;
+    let timer: number | undefined;
+    let playing = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let held = false;
+    const show = (n: number) => {
+      current = (n + slides.length) % slides.length;
+      slides.forEach((s, i) => {
+        const on = i === current;
+        s.classList.toggle('is-active', on);
+        if (on) s.removeAttribute('aria-hidden'); else s.setAttribute('aria-hidden', 'true');
+        s.querySelectorAll('a').forEach((a) => (on ? a.removeAttribute('tabindex') : a.setAttribute('tabindex', '-1')));
+      });
+      thumbs.forEach((d, i) => {
+        d.classList.toggle('is-active', i === current);
+        if (i === current) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+      });
+    };
+    const run = () => {
+      window.clearInterval(timer);
+      if (playing && !held) timer = window.setInterval(() => show(current + 1), 6000);
+    };
+    const paint = () => {
+      toggle.setAttribute('aria-label', (playing ? root.dataset.pause : root.dataset.play)!);
+      toggle.firstElementChild!.textContent = playing ? '❚❚' : '▶';
+    };
+    const go = (n: number) => { show(n); run(); };
+    thumbs.forEach((d, i) => d.addEventListener('click', () => go(i)));
+    root.querySelector('[data-hero="prev"]')!.addEventListener('click', () => go(current - 1));
+    root.querySelector('[data-hero="next"]')!.addEventListener('click', () => go(current + 1));
+    toggle.addEventListener('click', () => { playing = !playing; paint(); run(); });
+    const hold = (v: boolean) => () => { held = v; run(); };
+    root.addEventListener('mouseenter', hold(true));
+    root.addEventListener('mouseleave', hold(false));
+    root.addEventListener('focusin', hold(true));
+    root.addEventListener('focusout', hold(false));
+    let x = 0;
+    root.addEventListener('touchstart', (e) => { x = e.changedTouches[0].clientX; }, { passive: true });
+    root.addEventListener('touchend', (e) => {
+      const d = e.changedTouches[0].clientX - x;
+      if (Math.abs(d) > 50) go(current + (d < 0 ? 1 : -1));
+    }, { passive: true });
+    paint();
+    run();
+  }
+</script>

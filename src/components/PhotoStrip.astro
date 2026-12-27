@@ -1,0 +1,85 @@
+---
+// Row of our own photos that glides by itself and can be swiped or moved with the arrows.
+import { getCollection } from 'astro:content';
+import { slugs, type Lang } from '../data/i18n';
+import { publishedIn } from '../data/guides';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const copy = {
+  en: { title: 'Tangier in my photos', text: 'Real photos, taken while walking around the city.', prev: 'Previous photos', next: 'More photos' },
+  es: { title: 'Tánger en mis fotos', text: 'Fotos reales, hechas paseando por la ciudad.', prev: 'Fotos anteriores', next: 'Más fotos' },
+  fr: { title: 'Tanger en photos', text: 'De vraies photos, prises en me promenant en ville.', prev: 'Photos précédentes', next: 'Plus de photos' },
+  pt: { title: 'Tânger nas minhas fotos', text: 'Fotos reais, tiradas a passear pela cidade.', prev: 'Fotos anteriores', next: 'Mais fotos' },
+}[lang];
+// [photo, guide id, captions]
+const items: [string, string, Record<Lang, string>][] = [
+  ['villa-harris-museum', 'villa-harris-museum', { en: 'Villa Harris', es: 'Villa Harris', fr: 'Villa Harris', pt: 'Villa Harris' }],
+  ['tangier-corniche-sunset', 'tangier-in-one-day', { en: 'Sunset on the corniche', es: 'Atardecer en la corniche', fr: 'Coucher de soleil sur la corniche', pt: 'Pôr do sol na marginal' }],
+  ['medina-exchange-street-dusk', 'tangier-medina-guide', { en: 'The medina at dusk', es: 'La medina al anochecer', fr: 'La médina au crépuscule', pt: 'A medina ao anoitecer' }],
+  ['cafe-raqqas-juice-stand', 'food-in-tangier', { en: 'Fresh juice at Café Raqqas', es: 'Zumos en el Café Raqqas', fr: 'Jus frais au Café Raqqas', pt: 'Sumos no Café Raqqas' }],
+  ['villa-harris-carved-ceiling', 'villa-harris-museum', { en: 'Carved wooden ceiling', es: 'Techo de madera tallada', fr: 'Plafond en bois sculpté', pt: 'Teto de madeira talhada' }],
+  ['merkala-seafront-sunset', 'things-to-do-in-tangier', { en: 'Merkala', es: 'Merkala', fr: 'Merkala', pt: 'Merkala' }],
+  ['tangier-pastry-window', 'food-in-tangier', { en: 'Pastries in the medina', es: 'Dulces en la medina', fr: 'Pâtisseries dans la médina', pt: 'Doces na medina' }],
+  ['traditional-entrance-hall-tiles', 'where-to-stay-in-tangier', { en: 'Hotel Palace, medina', es: 'Hotel Palace, medina', fr: 'Hôtel Palace, médina', pt: 'Hotel Palace, medina' }],
+  ['cap-spartel-lighthouse-garden', 'cap-spartel-lighthouse', { en: 'Cap Spartel', es: 'Cabo Espartel', fr: 'Cap Spartel', pt: 'Cabo Espartel' }],
+  ['petit-socco-night', 'grand-socco-petit-socco', { en: 'Petit Socco at night', es: 'El Zoco Chico de noche', fr: 'Le Petit Socco la nuit', pt: 'O Petit Socco à noite' }],
+  ['villa-harris-white-walls', 'villa-harris-museum', { en: 'White walls and palm shadows', es: 'Muros blancos y sombras de palmera', fr: 'Murs blancs et ombres de palmiers', pt: 'Muros brancos e sombras de palmeiras' }],
+  ['tangier-kasbah-walls-port-view', 'tangier-medina-guide', { en: 'The Kasbah walls', es: 'Las murallas de la Kasbah', fr: 'Les remparts de la Kasbah', pt: 'As muralhas da Kasbah' }],
+];
+const en = (await getCollection('guides', ({ data }) => !data.draft)).map((g) => g.id);
+const local = lang === 'en' ? null : await publishedIn(lang);
+const hrefFor = (id: string) =>
+  lang === 'en' ? (en.includes(id) ? `/${id}/` : undefined) : local!.has(id) ? `/${lang}/${(slugs[lang] as Record<string, string>)[id]}/` : undefined;
+---
+<section class="strip" aria-label={copy.title}>
+  <div class="section-head">
+    <div>
+      <h2 class="section-title">{copy.title}</h2>
+      <p>{copy.text}</p>
+    </div>
+    <div class="strip-buttons">
+      <button type="button" class="round-btn round-btn--dark" data-strip="-1" aria-label={copy.prev}><span aria-hidden="true">←</span></button>
+      <button type="button" class="round-btn round-btn--dark" data-strip="1" aria-label={copy.next}><span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+  <ul class="strip-track" tabindex="0" aria-label={copy.title}>
+    {items.map(([photo, id, cap]) => {
+      const href = hrefFor(id);
+      const Tag = href ? 'a' : 'div';
+      return (
+        <li>
+          <Tag class="strip-item" href={href}>
+            <img src={`/images/${photo}.webp`} alt={cap[lang]} loading="lazy" decoding="async" />
+            <span aria-hidden="true">{cap[lang]}</span>
+          </Tag>
+        </li>
+      );
+    })}
+  </ul>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.strip').forEach((strip) => {
+    const track = strip.querySelector<HTMLElement>('.strip-track')!;
+    const step = () => (track.firstElementChild as HTMLElement).offsetWidth + 16;
+    let quietUntil = 0;
+    let dir = 1;
+    strip.querySelectorAll<HTMLButtonElement>('[data-strip]').forEach((b) =>
+      b.addEventListener('click', () => { quietUntil = Date.now() + 8000; track.scrollBy({ left: Number(b.dataset.strip) * step() * 2, behavior: 'smooth' }); }));
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let hover = false;
+    let seen = false;
+    strip.addEventListener('mouseenter', () => (hover = true));
+    strip.addEventListener('mouseleave', () => (hover = false));
+    track.addEventListener('touchstart', () => (quietUntil = Date.now() + 10000), { passive: true });
+    strip.addEventListener('focusin', () => (quietUntil = Date.now() + 10000));
+    new IntersectionObserver(([e]) => (seen = e.isIntersecting), { threshold: 0.3 }).observe(strip);
+    window.setInterval(() => {
+      if (hover || !seen || document.hidden || Date.now() < quietUntil) return;
+      const max = track.scrollWidth - track.clientWidth;
+      if (track.scrollLeft >= max - 4) dir = -1;
+      if (track.scrollLeft <= 4) dir = 1;
+      track.scrollBy({ left: dir * step(), behavior: 'smooth' });
+    }, 3200);
+  });
+</script>

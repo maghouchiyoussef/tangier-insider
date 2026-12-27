@@ -1,0 +1,41 @@
+---
+// Guide cards with topic buttons. Without JavaScript every card simply stays visible.
+import { looks, fallbackLook } from '../data/looks';
+import type { Lang } from '../data/i18n';
+interface Props { lang: Lang; title: string; guides: { href: string; id: string; title: string; description: string; tag?: string }[] }
+const { lang, title, guides } = Astro.props;
+const all = { en: 'All', es: 'Todo', fr: 'Tout', pt: 'Tudo' }[lang];
+const tags = [...new Set(guides.map((g) => g.tag).filter((t): t is string => Boolean(t)))];
+---
+<section class="guides">
+  <div class="section-head"><h2 class="section-title">{title}</h2></div>
+  <div class="chips" role="group" aria-label={title}>
+    <button type="button" class="chip is-active" data-tag="" aria-pressed="true">{all}</button>
+    {tags.map((t) => <button type="button" class="chip" data-tag={t} aria-pressed="false">{t}</button>)}
+  </div>
+  <div class="photo-cards">
+    {guides.map((g) => (
+      <a class="photo-card" href={g.href} data-tag={g.tag}>
+        <div class="photo-card-img">
+          <img src={`/images/${(looks[g.id] ?? fallbackLook).photos[0]}.webp`} alt="" loading="lazy" decoding="async" />
+          {g.tag && <span class="tag">{g.tag}</span>}
+        </div>
+        <div class="photo-card-body">
+          <h3>{g.title}</h3>
+          <p>{g.description}</p>
+        </div>
+      </a>
+    ))}
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.guides').forEach((box) => {
+    const chips = [...box.querySelectorAll<HTMLButtonElement>('.chip')];
+    const cards = [...box.querySelectorAll<HTMLElement>('.photo-card')];
+    chips.forEach((chip) => chip.addEventListener('click', () => {
+      chips.forEach((c) => { const on = c === chip; c.classList.toggle('is-active', on); c.setAttribute('aria-pressed', String(on)); });
+      cards.forEach((card) => { card.hidden = Boolean(chip.dataset.tag) && card.dataset.tag !== chip.dataset.tag; });
+    }));
+  });
+</script>
