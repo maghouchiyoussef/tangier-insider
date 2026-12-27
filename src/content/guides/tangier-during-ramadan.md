@@ -65,6 +65,11 @@ Later in the evening, especially after the *Isha* prayer (the night prayer), the
 - **The old medina and the markets**, busy and full of atmosphere. Our [Grand Socco and Petit Socco guide](/grand-socco-petit-socco/) explains how to get between the two squares.
 - **The cinema.** Tangier has several, including two Megarama cinemas, one of them in [Tanger City Mall](https://fr.le360.ma/culture/cinema-et-de-deux-multiplexes-pour-tanger-deux-185094/).
 
+<figure>
+<img src="/images/tangier-corniche-sunset.webp" width="960" height="480" alt="Tangier corniche at sunset with palm trees, the beach and a cruise ship in the bay" loading="lazy" decoding="async" />
+<figcaption>The corniche at sunset (photo taken outside Ramadan). Photo: Tangier Insider</figcaption>
+</figure>
+
 ## The mistake visitors make
 
 The main one is **eating, drinking or smoking in public during the day**. Imagine fasting since dawn while someone walks next to you with a sandwich or a cigarette. People can feel it as a provocation, or as a lack of respect for what they are doing.

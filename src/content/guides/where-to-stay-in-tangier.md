@@ -28,6 +28,11 @@ Here are the main areas, what they are like, and who they suit. I don't name spe
 
 The old town is where most visitors want to be. You sleep in a **riad** or a small guesthouse, usually a traditional house built around a central courtyard, often with a roof terrace looking over the port and the strait.
 
+<figure>
+<img src="/images/traditional-entrance-hall-tiles.webp" width="960" height="1280" alt="Entrance hall in Tangier with zellige tiles, a chandelier, a red sofa and a fountain in the courtyard behind" loading="lazy" decoding="async" />
+<figcaption>A traditional entrance hall with zellige tiles and a courtyard fountain. Photo: Tangier Insider</figcaption>
+</figure>
+
 **Pros**
 
 - You are steps from the [Grand Socco, the Petit Socco](/grand-socco-petit-socco/) and the main sights.
@@ -90,6 +95,11 @@ The Marshan is a quiet residential area on the cliffs west of the Kasbah. It is 
 
 East of the port, the long beach of Tangier's bay curves towards **Malabata**. Along this road (the corniche, Avenue Mohammed VI) you find large hotels, resorts, apartment buildings, cafés and restaurants facing the sea.
 
+<figure>
+<img src="/images/tangier-seafront-malabata-dusk.webp" width="960" height="480" alt="Tangier seafront road at dusk with palm trees, the promenade and the sea" loading="lazy" decoding="async" />
+<figcaption>The seafront road at the end of the day. Photo: Tangier Insider</figcaption>
+</figure>
+
 **Pros**
 
 - Beach and promenade right in front of you. Locals walk here every evening.
@@ -101,7 +111,12 @@ East of the port, the long beach of Tangier's bay curves towards **Malabata**. A
 - Further from the medina. You will need a taxi or a long walk along the beach to reach the old town.
 - In summer, the beach and the road are very busy.
 
-**Good for:** families, people travelling by car, and anyone who wants a beach holiday with the city nearby.
+<figure>
+<img src="/images/barcelo-tanger-seafront.webp" width="960" height="860" alt="Barceló Tanger hotel with blue and white balconies and palm trees on the seafront" loading="lazy" decoding="async" />
+<figcaption>The Barceló Tanger, one of the large hotels on the seafront road. Photo: Tangier Insider</figcaption>
+</figure>
+
+**Good for:** families, people travelling by car, and anyone who wants a beach holiday with the city nearby. The [Villa Harris Museum](/villa-harris-museum/) and its gardens are here too.
 
 ## Near the marina and the port (Tanja Marina Bay)
 
@@ -112,6 +127,11 @@ The redeveloped port area between the medina and the beach has new apartments, a
 ## Near the Tangier Ville train station
 
 The train station is east of the centre, near the beach road. There are hotels and apartments around it.
+
+<figure>
+<img src="/images/tangier-station-avenue.webp" width="960" height="760" alt="Wide avenue with palm trees, office towers and hotels near Tangier Ville train station" loading="lazy" decoding="async" />
+<figcaption>The area around Tangier Ville train station. Photo: Tangier Insider</figcaption>
+</figure>
 
 **Good for:** an early [Al Boraq train](/tangier-train-al-boraq/) to Rabat or Casablanca, or a late arrival on the airport bus, which [ends at the station](https://www.bladi.net/bus-aeroport-tanger-prix,108710.html).
 

@@ -1,7 +1,7 @@
 ---
 title: "Tangier in one day: a local's itinerary"
 description: "How to spend one day in Tangier: a simple, walkable plan from the medina and the Kasbah to Café Hafa and the Merkala sunset, with tips from a local."
-updated: 2026-12-26
+updated: 2026-12-27
 image: merkala-seafront-sunset
 draft: false
 ---
@@ -85,6 +85,13 @@ Get a quick snack, then choose:
 - **The corniche**, for an evening walk by the sea.
 - **The Petit Socco**, lively at night with its cafés.
 - **The cinema**, if it's raining or you've walked enough.
+
+With half a day more, add the [Villa Harris Museum](/villa-harris-museum/) and its gardens in Malabata.
+
+<figure>
+<img src="/images/tangier-corniche-sunset.webp" width="960" height="480" alt="Tangier corniche at sunset with palm trees, the beach and a cruise ship in the bay" loading="lazy" decoding="async" />
+<figcaption>The corniche at sunset. Photo: Tangier Insider</figcaption>
+</figure>
 
 ## Mistakes to avoid
 

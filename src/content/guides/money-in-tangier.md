@@ -1,7 +1,7 @@
 ---
 title: "Money in Tangier: dirhams, ATMs, exchange, cards and tipping"
 description: "Practical money guide for Tangier: how the Moroccan dirham works, how much cash you can bring, ATMs, exchange offices, card payments, the 'ryal' confusion and tipping."
-updated: 2026-12-26
+updated: 2026-12-27
 image: tangier-new-town-street
 draft: false
 ---
@@ -46,6 +46,18 @@ Exchange offices are common in the city centre and near the medina. They are reg
 - Bring your **passport**.
 - **Keep the receipt.** You may need it if you want to change dirhams back into euros or another currency before you leave.
 - Euros, US dollars and British pounds are the easiest currencies to change.
+- **Opening hours** can be long. One office in the medina, Change Al Akssa, shows **9:00 to 21:00**, and on **Friday 9:00 to 12:00 and 15:00 to 21:00** (sign photographed in December 2026). Other offices can be different.
+- You'll find several offices close together in the medina, so it's easy to compare the rates on the boards before you change.
+
+<figure>
+<img src="/images/exchange-office-opening-hours.webp" width="690" height="860" alt="Entrance of an exchange office in Tangier with its opening hours and rate board" loading="lazy" decoding="async" />
+<figcaption>An exchange office in the medina, with its opening hours on the door. Photo: Tangier Insider</figcaption>
+</figure>
+
+<figure>
+<img src="/images/exchange-office-medina.webp" width="780" height="860" alt="Currency exchange office on a paved street in the Tangier medina next to a shoe shop" loading="lazy" decoding="async" />
+<figcaption>Another exchange office a short walk away. Photo: Tangier Insider</figcaption>
+</figure>
 
 ### At the airport and the port
 

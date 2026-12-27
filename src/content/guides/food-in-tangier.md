@@ -1,7 +1,7 @@
 ---
 title: "What to eat in Tangier: local dishes, street food and typical prices"
 description: "A local's guide to food in Tangier: kalinti, bissara, fresh fish, tagines, Friday couscous, mint tea and pastries, with typical prices in dirhams and tips for eating out."
-updated: 2026-12-26
+updated: 2026-12-27
 image: moroccan-mint-tea
 draft: false
 ---
@@ -66,6 +66,11 @@ Tangier has many pastry shops, from traditional Moroccan sweets to French-style 
 - **Kaab el ghazal** ("gazelle horns"): crescent-shaped pastries filled with almond paste.
 - **Briouats:** small fried pastries, sweet with almonds and honey or savoury with meat or cheese.
 
+<figure>
+<img src="/images/tangier-pastry-window.webp" width="860" height="860" alt="Lit shop window in the Tangier medina with trays of Moroccan pastries made with almonds, pistachio and honey" loading="lazy" decoding="async" />
+<figcaption>A pastry shop window in the medina. Photo: Tangier Insider</figcaption>
+</figure>
+
 ## Mint tea and cafés
 
 Mint tea is not just a drink here, it is a habit. People drink it all day, very sweet, with fresh mint. If you want less sugar, say **"sukkar qlil"** (a little sugar) or **"bla sukkar"** (no sugar).
@@ -77,6 +82,13 @@ In a neighbourhood café, a mint tea or a coffee usually costs **less than 15 MA
 ## Fresh juice and fruit
 
 Fruit and vegetables in Tangier are seasonal and cheap. Juice stands and cafés make fresh **orange juice**, **avocado juice** (thick, with milk, almost a dessert) and seasonal mixes. Markets near the [Grand Socco](/grand-socco-petit-socco/) sell olives, dates, figs and fruit.
+
+On a menu I photographed at Café Raqqas in December 2026, an orange juice was **17 MAD**, most other single-fruit juices were **20 MAD**, and the larger special mixes cost more.
+
+<figure>
+<img src="/images/cafe-raqqas-juice-stand.webp" width="960" height="1280" alt="Juice menu with prices, crates of oranges and pomegranates and a pastry cabinet outside Café Raqqas in Tangier" loading="lazy" decoding="async" />
+<figcaption>Fresh juice prices and pomegranates outside Café Raqqas. Photo: Tangier Insider</figcaption>
+</figure>
 
 ## Typical prices at a glance
 
