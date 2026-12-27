@@ -29,8 +29,8 @@ Here are the main areas, what they are like, and who they suit. I don't name spe
 The old town is where most visitors want to be. You sleep in a **riad** or a small guesthouse, usually a traditional house built around a central courtyard, often with a roof terrace looking over the port and the strait.
 
 <figure>
-<img src="/images/traditional-entrance-hall-tiles.webp" width="960" height="1280" alt="Entrance hall in Tangier with zellige tiles, a chandelier, a red sofa and a fountain in the courtyard behind" loading="lazy" decoding="async" />
-<figcaption>A traditional entrance hall with zellige tiles and a courtyard fountain. Photo: Tangier Insider</figcaption>
+<img src="/images/traditional-entrance-hall-tiles.webp" width="960" height="1280" alt="Entrance hall of Hotel Palace in the Tangier medina with zellige tiles, a chandelier, a red sofa and a fountain in the courtyard behind" loading="lazy" decoding="async" />
+<figcaption>The entrance of Hotel Palace, a traditional building near the Petit Socco. Photo: Tangier Insider</figcaption>
 </figure>
 
 **Pros**
