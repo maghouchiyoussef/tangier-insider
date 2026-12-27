@@ -83,7 +83,9 @@ In a neighbourhood café, a mint tea or a coffee usually costs **less than 15 MA
 
 Fruit and vegetables in Tangier are seasonal and cheap. Juice stands and cafés make fresh **orange juice**, **avocado juice** (thick, with milk, almost a dessert) and seasonal mixes. Markets near the [Grand Socco](/grand-socco-petit-socco/) sell olives, dates, figs and fruit.
 
-On a menu I photographed at Café Raqqas in December 2026, an orange juice was **17 MAD**, most other single-fruit juices were **20 MAD**, and the larger special mixes cost more.
+**A good stop: Café Raqqas.** People passing by stop here for a pastry, or for a fresh orange or pomegranate juice to take away. If you have more time, go upstairs: there's a café up there, and it's a nice place to sit.
+
+On the menu I photographed there in December 2026, an orange juice was **17 MAD**, most other single-fruit juices were **20 MAD**, and the larger special mixes cost more.
 
 <figure>
 <img src="/images/cafe-raqqas-juice-stand.webp" width="960" height="1280" alt="Juice menu with prices, crates of oranges and pomegranates and a pastry cabinet outside Café Raqqas in Tangier" loading="lazy" decoding="async" />
