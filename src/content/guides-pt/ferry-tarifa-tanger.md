@@ -30,7 +30,7 @@ Atravessar de Espanha para Tânger é uma das formas mais fáceis de chegar a Ma
 
 </div>
 
-**Vai visitar Tânger? Apanhe o ferry de Tarifa.** Sai do barco em plena cidade. De Tanger Med ainda precisa de um táxi, autocarro ou shuttle: o site oficial do porto indica 20 a 30 minutos de estrada.
+**Vai visitar Tânger? Apanhe o ferry de Tarifa.** Sai do barco em plena cidade. De Tanger Med ainda precisa de um táxi ou autocarro: o site oficial do porto indica 20 a 30 minutos de estrada.
 
 <div class="note">
 ℹ️ A DFDS (antiga FRS) anunciou no seu site o fim da sua linha Tarifa–Tanger Ville. Confirme no site antes de contar com ela.
@@ -123,4 +123,4 @@ Mais ideias: [o que fazer em Tânger](/pt/o-que-fazer-em-tanger/).
 
 ## Chega antes a Tanger Med?
 
-Tanger Med fica fora da cidade. Segundo o site oficial do porto, pode continuar de táxi, autocarro urbano ALSA ou shuttle, e a viagem até Tânger demora cerca de 20 a 30 minutos (35 a 54 km conforme o bairro). Os preços não estão publicados: combine o preço do táxi antes de partir. Tudo explicado em [Tanger Med ou Tanger Ville](/pt/tanger-med-ou-tanger-ville/).
+Tanger Med fica fora da cidade. Segundo o site oficial do porto, pode continuar de táxi ou no autocarro urbano ALSA, e a viagem até Tânger demora cerca de 20 a 30 minutos (35 a 54 km conforme o bairro). Os preços não estão publicados: combine o preço do táxi antes de partir. Tudo explicado em [Tanger Med ou Tanger Ville](/pt/tanger-med-ou-tanger-ville/).

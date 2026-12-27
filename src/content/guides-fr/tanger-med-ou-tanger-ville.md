@@ -1,7 +1,7 @@
 ---
 title: "Tanger Med ou Tanger Ville : quel port choisir ?"
 description: "Tanger a deux ports pour les ferries depuis l'Espagne : Tanger Ville en plein centre et Tanger Med à 35–54 km. Lequel choisir, durée, prix et comment rejoindre la ville."
-updated: 2026-12-03
+updated: 2026-12-27
 en: tanger-med-vs-tangier-ville
 draft: false
 ---
@@ -34,7 +34,7 @@ C'est l'erreur la plus courante : réserver un ferry pas cher « pour Tanger » 
 | Durée | Environ **1 heure** | Environ **1 h 30** (AML indique 2 heures) |
 | Compagnies | Baleària, AML | Baleària, AML, DFDS, Trasmediterránea |
 | Piéton, aller simple* | Baleària **41 €**, AML **317 MAD** | DFDS **31 €**, Baleària **36 €**, AML **224 MAD** |
-| Rejoindre Tanger | À pied (moins de 15 min) ou petit taxi | Taxi, bus ou navette, environ 20–30 min de route |
+| Rejoindre Tanger | À pied (moins de 15 min) ou petit taxi | Taxi ou bus, environ 20–30 min de route |
 
 </div>
 
@@ -51,17 +51,32 @@ Le billet Algésiras–Tanger Med est souvent moins cher de quelques euros. Mais
 <figcaption>Le port passagers de Tanger Med, loin de la ville. Photo : Tangier Insider</figcaption>
 </figure>
 
-Selon le [site officiel des passagers de Tanger Med](https://www.tangermed-passagers.com/fr/mon-voyage/depuis-tanger-med), vous pouvez continuer en **taxi**, en bus **ALSA** ou en navette. Le trajet dure environ **20 à 30 minutes**. Les prix n'y sont pas publiés : convenez du prix du taxi avant de partir.
+Le [site officiel des passagers du port](https://www.tangermed-passagers.com/fr/mon-voyage/depuis-tanger-med) indique deux moyens de circuler entre le port et la ville : le **taxi** et le bus urbain **ALSA**, qui part de la gare de Tanger Ville. Par la route, il compte **20 minutes** (35 km) jusqu'à l'est de Tanger et **30 minutes** (54 km) jusqu'à l'ouest. Il ne donne pas de tarifs : convenez du prix du taxi avant de partir.
+
+La navette dont on parle parfois transporte seulement les piétons entre les contrôles et le bateau. Elle ne va pas à Tanger.
 
 Par expérience, voici vos vraies options :
 
 - **Un taxi privé (« course »)** : le plus rapide. Négociez le prix avant de monter ; environ **100 dirhams** est un maximum raisonnable jusqu'à Tanger.
 - **Un grand taxi régional** : les taxis collectifs qui viennent de Fnideq ou de Dalia ont parfois une place libre. Si c'est le cas, c'est moins cher.
 - **Le bus** : le moins cher, environ **8 dirhams** (estimation locale). Il faut marcher jusqu'à l'arrêt, à l'extérieur du port.
+- **Le bus horaire indiqué par Baleària** : [25 dirhams](https://www.balearia.com/fr/bureaux/tanger-ville). Il part de Tanger Med toutes les heures de **7 h à 23 h** et s'arrête place Al Jamia al Arabia, à côté de l'ancienne gare routière. Dans l'autre sens, il circule toutes les heures de 6 h à 23 h.
 
 Les bus et les grands taxis collectifs vous déposent en général près de la **gare de Tanger Ville**, à environ 20 minutes en petit taxi du centre (voir le [guide de l'Al Boraq](/fr/train-al-boraq-tanger/)).
 
 **Conseil local :** si le prix du taxi au port est trop élevé, soyez patient : sortez et prenez le bus ou un taxi collectif.
+
+## Quel port vous convient ?
+
+- **Excursion d'une journée à pied :** Tanger Ville. Avec quelques heures seulement, mieux vaut ne pas les passer sur la route de Tanger Med.
+- **Séjour à Tanger, à pied :** Tanger Ville, sauf si vous trouvez un billet beaucoup moins cher et arrivez assez tôt pour prendre le bus.
+- **En voiture, séjour à Tanger :** les deux conviennent. Comparez le prix total avec le véhicule, pas seulement le tarif passager.
+- **En voiture vers le sud :** Tanger Med. Le site du port compte **2 h 30** de route jusqu'à Rabat et **3 h 30** jusqu'à Casablanca.
+- **Vers Tétouan :** Tanger Med est aussi pratique, à 46 km et environ 45 minutes.
+
+## Vérifiez le billet avant de payer
+
+Les sites de réservation écrivent souvent « Tanger » pour les deux ports. Regardez le côté espagnol : **Tarifa, c'est Tanger Ville ; Algésiras, c'est Tanger Med**. Si le billet indique « Tanger Med », prévoyez le trajet jusqu'en ville avant de partir, surtout si vous arrivez tard le soir, à l'heure des derniers bus.
 
 ## Contrôle des passeports
 

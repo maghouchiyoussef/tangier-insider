@@ -30,7 +30,7 @@ Es el error más común: las dos travesías principales llegan a **dos puertos d
 
 </div>
 
-**¿Vas a visitar Tánger? Coge el ferry de Tarifa.** Bajas del barco en plena ciudad. Desde Tánger Med todavía necesitas un taxi, autobús o lanzadera: la web oficial del puerto indica 20–30 minutos por carretera.
+**¿Vas a visitar Tánger? Coge el ferry de Tarifa.** Bajas del barco en plena ciudad. Desde Tánger Med todavía necesitas un taxi o autobús: la web oficial del puerto indica 20–30 minutos por carretera.
 
 <div class="note">
 ℹ️ DFDS (antes FRS) anunció en su web que deja de operar la línea Tarifa–Tánger Ville. Consulta su web antes de contar con ella.
@@ -123,7 +123,7 @@ Más ideas: [qué ver en Tánger](/es/que-ver-en-tanger/).
 
 ## ¿Y si llegas a Tánger Med?
 
-Tánger Med está fuera de la ciudad. Según la web oficial del puerto, puedes seguir en taxi, en el autobús urbano ALSA o en lanzadera, y el trayecto hasta Tánger dura unos 20–30 minutos (35–54 km según la zona de la ciudad). Allí no se publican precios, así que acuerda la tarifa del taxi antes de salir. Lo explicamos todo en [Tánger Med o Tánger Ville](/es/tanger-med-o-tanger-ville/).
+Tánger Med está fuera de la ciudad. Según la web oficial del puerto, puedes seguir en taxi o en el autobús urbano ALSA, y el trayecto hasta Tánger dura unos 20–30 minutos (35–54 km según la zona de la ciudad). Allí no se publican precios, así que acuerda la tarifa del taxi antes de salir. Lo explicamos todo en [Tánger Med o Tánger Ville](/es/tanger-med-o-tanger-ville/).
 
 ## Respuestas rápidas
 

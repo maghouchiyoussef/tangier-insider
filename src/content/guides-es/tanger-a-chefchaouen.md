@@ -1,7 +1,7 @@
 ---
 title: "De Tánger a Chefchaouen: grand taxi, autobús CTM y precios de un local"
 description: "Cómo ir de Tánger a Chefchaouen, la ciudad azul: grand taxi compartido directo o por Tetuán, el autobús CTM, precios reales, tiempos de viaje y dónde están las estaciones."
-updated: 2026-12-03
+updated: 2026-12-27
 en: tangier-to-chefchaouen
 draft: false
 ---
@@ -41,6 +41,22 @@ La compañía nacional de autobuses **CTM** tiene un autobús directo desde su e
 
 Consulta horarios y precios actuales, y reserva, en la [web oficial de CTM](https://www.ctm.ma/) o su app. En verano y los fines de semana, reserva con uno o dos días de antelación.
 
+Estas eran las salidas directas de CTM publicadas el 27 de diciembre de 2026, desde **85 dírhams** por trayecto:
+
+<div class="table-scroll">
+
+| Tánger → Chefchaouen | Chefchaouen → Tánger |
+|---|---|
+| 07:45 → 10:00 | 12:20 → 15:30 |
+| 09:00 → 11:30 | 15:30 → 18:00 |
+| 10:15 → 12:45 | 17:45 → 20:15 |
+| 12:15 → 14:50 | 18:45 → 21:30 |
+| 16:00 → 18:30 | 21:15 → 23:30 |
+
+</div>
+
+Fuente: un directorio marroquí que las copia de la web de reservas de CTM ([ida](https://www.annuaire-gratuit.ma/horaires-autocar-ctm/tanger/chefchaouen), [vuelta](https://www.annuaire-gratuit.ma/horaires-autocar-ctm/chefchaouen/tanger)). Pueden cambiar según la temporada: confírmalas en CTM antes de organizarte.
+
 ## Qué ver en Chefchaouen
 
 ### La medina azul
@@ -60,7 +76,7 @@ El motivo por el que viene todo el mundo: callejuelas y escaleras pintadas en to
 La plaza principal de la medina, llena de cafés, junto a la antigua Kasbah y la Gran Mezquita. Un buen sitio para comer y tomar un té con hierbabuena.
 
 ### La Kasbah
-La antigua fortaleza de la plaza, con jardines y un pequeño museo.
+La antigua fortaleza de la plaza. El pueblo empezó aquí: Moulay Ali Ben Rachid lo [fundó en 1471](https://obs.agenda21culture.net/en/good-practices/impact-mediterranean-diet-region-around-chefchaouen). Hoy tiene jardines, un pequeño museo y una antigua prisión, y puedes [subir a la torre](https://www.roughguides.com/morocco/things-to-do-in-chefchaouen/) para ver la medina y las montañas.
 
 ### Ras el Maa
 El manantial y la pequeña cascada justo fuera de las murallas de la medina, donde los vecinos vienen a refrescarse.
@@ -73,14 +89,31 @@ Una antigua mezquita en la colina sobre el pueblo, a la que se sube por un camin
 <figcaption>Chefchaouen en su ladera. Foto: Pexels</figcaption>
 </figure>
 
+## Más allá de las calles azules
+
+### Akchour y el Parque Nacional de Talassemtane
+El [parque, de 580 km²](https://www.lonelyplanet.com/destinations/morocco/talassemtane-national-park), empieza justo a las afueras de Chefchaouen. Las rutas más conocidas salen de la zona de **Akchour**: las cascadas y el Puente de Dios, un arco natural de piedra. Reserva un día entero, así que solo tiene sentido si duermes en Chefchaouen.
+
+### Cocina de montaña
+Chefchaouen representa a Marruecos entre las [comunidades emblemáticas de la dieta mediterránea de la UNESCO](https://obs.agenda21culture.net/en/good-practices/impact-mediterranean-diet-region-around-chefchaouen). Buena excusa para pedir algo local en lugar de una pizza en la plaza.
+
 ## ¿Excursión de un día o dormir allí?
 
-**Quédate al menos una noche.** Se puede ir y volver en el día, pero con unas 3 horas de carretera (ida y vuelta) solo tienes unas pocas horas en el pueblo, y te pierdes lo mejor: Chefchaouen tiene un encanto especial **por la noche**, cuando se van los visitantes del día y las callejuelas azules se quedan tranquilas e iluminadas.
+**Quédate al menos una noche.** Se puede ir y volver en el día, pero con unas 3 horas de carretera (ida y vuelta) pasas buena parte del día viajando y te pierdes lo mejor: Chefchaouen tiene un encanto especial **por la noche**, cuando se van los visitantes del día y las callejuelas azules se quedan tranquilas e iluminadas.
 
 <figure>
 <img src="/images/chefchaouen-white-house-blue-windows.webp" width="1068" height="1600" alt="Una casa blanca con ventanas azules, flores y macetas azules en Chefchaouen, con la montaña detrás" loading="lazy" decoding="async" />
 <figcaption>Casas azules y blancas en Chefchaouen. Foto: Pexels</figcaption>
 </figure>
+
+### Si solo tienes un día
+
+En autobús, los horarios de arriba permiten dos planes razonables:
+
+- **Ida a las 07:45, vuelta a las 17:45:** unas 7 horas y 45 minutos en el pueblo.
+- **Ida a las 09:00, vuelta a las 18:45:** unas 7 horas y 15 minutos en el pueblo.
+
+Compra la vuelta a la vez que la ida. Las estaciones están fuera de los dos cascos antiguos, así que deja tiempo para un petit taxi en cada extremo.
 
 ## Cuándo ir
 

@@ -30,7 +30,7 @@ This is the most common mistake visitors make: the two main crossings arrive at 
 
 </div>
 
-**Visiting Tangier itself? Take the Tarifa ferry.** (More in [Tanger Med vs Tangier Ville](/tanger-med-vs-tangier-ville/).) You walk off the boat in the city. From Tanger Med you still need a taxi, bus or shuttle to reach Tangier: the port's official website gives 20–30 minutes by road.
+**Visiting Tangier itself? Take the Tarifa ferry.** (More in [Tanger Med vs Tangier Ville](/tanger-med-vs-tangier-ville/).) You walk off the boat in the city. From Tanger Med you still need a taxi or bus to reach Tangier: the port's official website gives 20–30 minutes by road.
 
 <div class="note">
 ℹ️ DFDS (formerly FRS) announced on its website that it is stopping its Tarifa–Tangier Ville service. Check its site before planning around it.
@@ -123,7 +123,7 @@ More ideas: [things to do in Tangier](/things-to-do-in-tangier/).
 
 ## Arriving at Tanger Med instead?
 
-Tanger Med is outside the city. According to the port's official website, you can continue by taxi, the ALSA city bus, or a shuttle, and the drive to Tangier takes about 20–30 minutes (35–54 km depending on which part of the city you're going to). Prices are not published there, so agree on any taxi fare before you set off.
+Tanger Med is outside the city. According to the port's official website, you can continue by taxi or the ALSA city bus, and the drive to Tangier takes about 20–30 minutes (35–54 km depending on which part of the city you're going to). Prices are not published there, so agree on any taxi fare before you set off.
 
 ## Quick answers
 

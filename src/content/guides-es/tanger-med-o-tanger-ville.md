@@ -1,7 +1,7 @@
 ---
 title: "Tánger Med o Tánger Ville: ¿qué puerto elegir?"
 description: "Tánger tiene dos puertos para los ferris desde España: Tánger Ville en plena ciudad y Tánger Med a 35–54 km. Cuál elegir, duración de la travesía, precios y cómo llegar a la ciudad."
-updated: 2026-11-27
+updated: 2026-12-27
 en: tanger-med-vs-tangier-ville
 draft: false
 ---
@@ -34,7 +34,7 @@ Es el error más común: reservar un ferry barato "a Tánger" y darse cuenta al 
 | Duración | Unos **60 minutos** | Unos **90 minutos** (AML indica 2 horas) |
 | Navieras | Baleària, AML | Baleària, AML, DFDS, Trasmediterránea |
 | Pasajero a pie, solo ida* | Baleària **41 €**, AML **317 MAD** | DFDS **31 €**, Baleària **36 €**, AML **224 MAD** |
-| Llegar a Tánger | A pie (menos de 15 min) o petit taxi | Taxi, autobús o lanzadera, unos 20–30 min por carretera |
+| Llegar a Tánger | A pie (menos de 15 min) o petit taxi | Taxi o autobús, unos 20–30 min por carretera |
 
 </div>
 
@@ -51,17 +51,32 @@ El billete Algeciras–Tánger Med suele ser unos euros más barato. Pero si sum
 <figcaption>El puerto de pasajeros de Tánger Med, lejos de la ciudad. Foto: Tangier Insider</figcaption>
 </figure>
 
-Según la [web oficial de pasajeros de Tánger Med](https://www.tangermed-passagers.com/fr/mon-voyage/depuis-tanger-med), puedes seguir en **taxi**, en el autobús **ALSA** o en lanzadera. El trayecto dura unos **20–30 minutos**. Allí no se publican precios, así que acuerda la tarifa del taxi antes de salir.
+La [web oficial de pasajeros del puerto](https://www.tangermed-passagers.com/fr/mon-voyage/depuis-tanger-med) indica dos formas de ir entre el puerto y la ciudad: el **taxi** y el autobús urbano **ALSA**, que sale de la estación de tren de Tánger Ville. Por carretera calcula **20 minutos** (35 km) hasta el este de Tánger y **30 minutos** (54 km) hasta el oeste. No publica tarifas, así que acuerda el precio del taxi antes de salir.
+
+La lanzadera de la que quizá leas solo lleva a los pasajeros a pie entre los controles y el barco. No va a Tánger.
 
 Por experiencia, estas son tus opciones reales:
 
 - **Un taxi privado ("course")**: lo más rápido. Negocia el precio antes de subir; unos **100 dírhams** es un máximo razonable hasta Tánger.
 - **Un grand taxi regional**: los taxis compartidos que vienen de Fnideq o Dalia a veces tienen una plaza libre. Si es así, sale más barato.
 - **El autobús**: lo más barato, unos **8 dírhams** (estimación local). Tienes que caminar hasta la parada, fuera del puerto.
+- **El autobús de cada hora que indica Baleària**: [25 dírhams](https://www.balearia.com/fr/bureaux/tanger-ville). Sale de Tánger Med cada hora de **07:00 a 23:00** y para en la plaza Al Jamia al Arabia, junto a la antigua estación de autobuses (Gare Routière). En sentido contrario pasa cada hora de 06:00 a 23:00.
 
 Los autobuses y los grand taxis compartidos suelen dejarte cerca de la **estación de tren de Tánger Ville**, a unos 20 minutos en petit taxi del centro (mira la [guía del Al Boraq](/es/tren-al-boraq-tanger/)).
 
 **Consejo local:** si el precio del taxi en el puerto es demasiado alto, ten paciencia: sal y coge el autobús o un taxi compartido.
+
+## ¿Qué puerto te conviene?
+
+- **Excursión de un día a pie:** Tánger Ville. Con pocas horas, no te conviene gastarlas en la carretera de Tánger Med.
+- **Te alojas en Tánger y vas a pie:** Tánger Ville, salvo que encuentres un billete mucho más barato y llegues con tiempo para coger el autobús.
+- **Con coche y alojamiento en Tánger:** sirven los dos. Compara el precio total con el vehículo, no solo el del pasajero.
+- **Con coche hacia el sur:** Tánger Med. La web del puerto calcula **2 h 30** hasta Rabat y **3 h 30** hasta Casablanca.
+- **Si vas a Tetuán:** Tánger Med también es práctico, a 46 km y unos 45 minutos.
+
+## Mira bien el billete antes de pagar
+
+Las webs de reservas suelen poner solo "Tánger" para los dos puertos. Fíjate en el lado español: **Tarifa es Tánger Ville, Algeciras es Tánger Med**. Si el billete dice "Tánger Med", organiza antes el trayecto hasta la ciudad, sobre todo si llegas tarde por la noche, cuando salen los últimos autobuses.
 
 ## Control de pasaportes
 

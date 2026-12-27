@@ -1,7 +1,7 @@
 ---
 title: "De Tânger a Chefchaouen: grand taxi, autocarro CTM e preços de um local"
 description: "Como ir de Tânger a Chefchaouen, a cidade azul: grand taxi partilhado direto ou via Tetuão, o autocarro CTM, preços reais, duração da viagem e onde ficam as estações."
-updated: 2026-12-03
+updated: 2026-12-27
 en: tangier-to-chefchaouen
 draft: false
 ---
@@ -41,6 +41,22 @@ A companhia nacional de autocarros **CTM** tem um autocarro direto a partir da s
 
 Veja os horários e preços atuais, e reserve, no [site oficial da CTM](https://www.ctm.ma/) ou na app. No verão e ao fim de semana, reserve com um ou dois dias de antecedência.
 
+Estas eram as partidas diretas da CTM publicadas a 27 de dezembro de 2026, a partir de **85 dirhams** por trajeto:
+
+<div class="table-scroll">
+
+| Tânger → Chefchaouen | Chefchaouen → Tânger |
+|---|---|
+| 07:45 → 10:00 | 12:20 → 15:30 |
+| 09:00 → 11:30 | 15:30 → 18:00 |
+| 10:15 → 12:45 | 17:45 → 20:15 |
+| 12:15 → 14:50 | 18:45 → 21:30 |
+| 16:00 → 18:30 | 21:15 → 23:30 |
+
+</div>
+
+Fonte: um diretório marroquino que as copia do site de reservas da CTM ([ida](https://www.annuaire-gratuit.ma/horaires-autocar-ctm/tanger/chefchaouen), [volta](https://www.annuaire-gratuit.ma/horaires-autocar-ctm/chefchaouen/tanger)). Podem mudar com a época: confirme na CTM antes de se organizar.
+
 ## O que ver em Chefchaouen
 
 ### A medina azul
@@ -60,7 +76,7 @@ A razão pela qual toda a gente vem: ruelas e escadas pintadas em todos os tons 
 A praça principal da medina, cheia de cafés, ao lado da antiga Kasbah e da Grande Mesquita. Um bom sítio para almoçar e beber um chá de menta.
 
 ### A Kasbah
-A antiga fortaleza na praça, com jardins e um pequeno museu.
+A antiga fortaleza na praça. A cidade começou aqui: Moulay Ali Ben Rachid [fundou-a em 1471](https://obs.agenda21culture.net/en/good-practices/impact-mediterranean-diet-region-around-chefchaouen). Hoje tem jardins, um pequeno museu e uma antiga prisão, e pode [subir à torre](https://www.roughguides.com/morocco/things-to-do-in-chefchaouen/) para ver a medina e as montanhas.
 
 ### Ras el Maa
 A nascente e a pequena cascata mesmo fora das muralhas da medina, onde os locais vêm refrescar-se.
@@ -73,14 +89,31 @@ Uma antiga mesquita na colina acima da cidade, a que se chega por um caminho a p
 <figcaption>Chefchaouen na sua encosta. Foto: Pexels</figcaption>
 </figure>
 
+## Para lá das ruelas azuis
+
+### Akchour e o Parque Nacional de Talassemtane
+O [parque de 580 km²](https://www.lonelyplanet.com/destinations/morocco/talassemtane-national-park) começa mesmo à saída de Chefchaouen. Os passeios mais conhecidos partem da zona de **Akchour**: as cascatas e a Ponte de Deus, um arco natural de pedra. Conte com um dia inteiro, por isso só faz sentido se dormir em Chefchaouen.
+
+### Cozinha de montanha
+Chefchaouen representa Marrocos entre as [comunidades emblemáticas da dieta mediterrânica da UNESCO](https://obs.agenda21culture.net/en/good-practices/impact-mediterranean-diet-region-around-chefchaouen). Uma boa razão para pedir algo local em vez de uma pizza na praça.
+
 ## Ir e voltar no mesmo dia ou dormir lá?
 
-**Fique pelo menos uma noite.** É possível ir e voltar no mesmo dia, mas com cerca de 3 horas de estrada (ida e volta) fica só com algumas horas na cidade, e perde o melhor: Chefchaouen tem um encanto especial **à noite**, quando os visitantes do dia já partiram e as ruelas azuis ficam calmas e iluminadas.
+**Fique pelo menos uma noite.** É possível ir e voltar no mesmo dia, mas com cerca de 3 horas de estrada (ida e volta) passa boa parte do dia em viagem, e perde o melhor: Chefchaouen tem um encanto especial **à noite**, quando os visitantes do dia já partiram e as ruelas azuis ficam calmas e iluminadas.
 
 <figure>
 <img src="/images/chefchaouen-white-house-blue-windows.webp" width="1068" height="1600" alt="Uma casa branca com janelas azuis, flores e vasos azuis em Chefchaouen, com a montanha atrás" loading="lazy" decoding="async" />
 <figcaption>Casas azuis e brancas em Chefchaouen. Foto: Pexels</figcaption>
 </figure>
+
+### Se só tiver um dia
+
+De autocarro, os horários acima permitem dois planos razoáveis:
+
+- **Ida às 07:45, volta às 17:45:** cerca de 7h45 na cidade.
+- **Ida às 09:00, volta às 18:45:** cerca de 7h15 na cidade.
+
+Compre a volta ao mesmo tempo que a ida. As estações ficam fora das duas cidades antigas, por isso guarde tempo para um petit taxi em cada ponta.
 
 ## Quando ir
 

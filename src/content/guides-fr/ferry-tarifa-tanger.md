@@ -30,7 +30,7 @@ C'est l'erreur la plus fréquente : les deux principales traversées arrivent da
 
 </div>
 
-**Vous visitez Tanger ? Prenez le ferry de Tarifa.** Vous descendez du bateau en pleine ville. Depuis Tanger Med, il faut encore un taxi, un bus ou une navette : le site officiel du port indique 20 à 30 minutes de route.
+**Vous visitez Tanger ? Prenez le ferry de Tarifa.** Vous descendez du bateau en pleine ville. Depuis Tanger Med, il faut encore un taxi ou un bus : le site officiel du port indique 20 à 30 minutes de route.
 
 <div class="note">
 ℹ️ DFDS (ex-FRS) a annoncé sur son site l'arrêt de sa ligne Tarifa–Tanger Ville. Vérifiez sur son site avant de compter dessus.
@@ -123,4 +123,4 @@ Plus d'idées : [que faire à Tanger](/fr/que-faire-a-tanger/).
 
 ## Vous arrivez plutôt à Tanger Med ?
 
-Tanger Med est hors de la ville. Selon le site officiel du port, vous pouvez continuer en taxi, en bus urbain ALSA ou en navette, et le trajet jusqu'à Tanger dure environ 20 à 30 minutes (35 à 54 km selon le quartier). Les prix n'y sont pas publiés : convenez du prix du taxi avant de partir. Tout est expliqué dans [Tanger Med ou Tanger Ville](/fr/tanger-med-ou-tanger-ville/).
+Tanger Med est hors de la ville. Selon le site officiel du port, vous pouvez continuer en taxi ou en bus urbain ALSA, et le trajet jusqu'à Tanger dure environ 20 à 30 minutes (35 à 54 km selon le quartier). Les prix n'y sont pas publiés : convenez du prix du taxi avant de partir. Tout est expliqué dans [Tanger Med ou Tanger Ville](/fr/tanger-med-ou-tanger-ville/).

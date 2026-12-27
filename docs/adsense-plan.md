@@ -23,9 +23,9 @@
 - [ ] جمع دروس Learn Darija الـ 6 فصفحة وحدة مع redirect
 
 ## الأسبوع 4 و5 (16 - 29 يناير)
-- [ ] /tanger-med-vs-tangier-ville/ والترجمات ديالو
+- [x] /tanger-med-vs-tangier-ville/ والترجمات ديالو (27 دجنبر). تصلحات غلطة: الـ navette كتخدم غير داخل البور
 - [ ] /darija-for-travelers/ والترجمات ديالو
-- [ ] /tangier-to-chefchaouen/ والترجمات ديالو
+- [x] /tangier-to-chefchaouen/ والترجمات ديالو (27 دجنبر). أوقات CTM خاصها تراجع كل موسم
 - [ ] /things-to-do-in-tangier/ والترجمات ديالو
 
 ## من بعد
