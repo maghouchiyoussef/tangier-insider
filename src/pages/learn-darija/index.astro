@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Collage from '../../components/Collage.astro';
-import { lessons } from '../../data/darija-course';
+import { lessons, quizFor } from '../../data/darija-course';
 ---
 <Base
   title="Learn Darija: a free mini-course for travelers"
@@ -24,36 +24,116 @@ import { lessons } from '../../data/darija-course';
     <div class="bar"><span class="js-bar"></span></div>
   </div>
 
-  <ol class="lesson-list">
-    {lessons.map((l, i) => (
-      <li>
-        <a class="lesson-item" href={`/learn-darija/${l.id}/`} data-lesson={l.id}>
-          <span class="lesson-num">{i + 1}</span>
-          <span class="lesson-body">
-            <strong>{l.title}</strong>
-            <span>{l.goal} · {l.words.length} words</span>
-          </span>
-          <span class="lesson-check" aria-hidden="true">✓</span>
-        </a>
-      </li>
-    ))}
-  </ol>
+  <nav class="chips course-chips" aria-label="Lessons">
+    {lessons.map((l, i) => <a class="chip" href={`#${l.id}`} data-chip={l.id}>{i + 1}. {l.title}</a>)}
+  </nav>
+
+  {lessons.map((l, i) => (
+    <section class="lesson course-lesson" id={l.id} data-lesson={l.id}>
+      <h2><span class="lesson-num">{i + 1}</span> {l.title}</h2>
+      <p class="meta">{l.goal} Tap a card to see the Darija.</p>
+      <div class="flashcards">
+        {l.words.map((w) => (
+          <button type="button" class="flashcard" aria-pressed="false">
+            <span class="fc-front">{w.en}</span>
+            <span class="fc-back"><strong>{w.darija}</strong>{w.say && <em>{w.say}</em>}</span>
+          </button>
+        ))}
+      </div>
+      {l.tip && <p class="note">💡 {l.tip}</p>}
+      <details class="course-quiz">
+        <summary>Quick quiz: {l.title}</summary>
+        <form class="quiz" onsubmit="return false">
+          {quizFor(l, i).map((q, qi) => (
+            <fieldset class="quiz-q" data-answer={q.answer}>
+              <legend>{qi + 1}. How do you say “{q.question}”?</legend>
+              {q.options.map((o) => (
+                <label class="quiz-opt"><input type="radio" name={q.id} value={o} /><span>{o}</span></label>
+              ))}
+              <p class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+          ))}
+        </form>
+        <div class="quiz-result" aria-live="polite" hidden>
+          <p class="js-score"></p>
+          <button type="button" class="btn js-retry">Try again</button>
+        </div>
+      </details>
+    </section>
+  ))}
 
   <p class="meta">Your progress is saved only in this browser. Want the full word list on one page? See <a href="/darija-for-travelers/">Darija for travelers</a>.</p>
   <div class="note">📱 <strong>Practise offline:</strong> our free Android app <a href="https://play.google.com/store/apps/details?id=com.devfoxmy.pocketdarija" rel="noopener">Pocket Darija</a> has 220+ phrases with audio, 5 short dialogues (taxi, port, souk, café, a Moroccan home), a "show to the driver" screen and a dirham ↔ frank price converter.</div>
 
   <script>
-    let done: string[] = [];
-    try { done = JSON.parse(localStorage.getItem('ti-darija-done') || '[]'); } catch { done = []; }
-    const total = Number(document.querySelector<HTMLElement>('.course-progress')?.dataset.total || 0);
-    const count = document.querySelectorAll<HTMLElement>('[data-lesson]').length;
-    document.querySelectorAll<HTMLElement>('[data-lesson]').forEach((el) => {
-      if (done.includes(el.dataset.lesson!)) el.classList.add('is-done');
+    let saved: string[] = [];
+    try { saved = JSON.parse(localStorage.getItem('ti-darija-done') || '[]'); } catch { saved = []; }
+    const done = new Set(saved);
+    const chips = [...document.querySelectorAll<HTMLElement>('[data-chip]')];
+    const paint = () => {
+      const n = chips.filter((c) => { const on = done.has(c.dataset.chip!); c.classList.toggle('is-done', on); return on; }).length;
+      document.querySelector('.js-done')!.textContent = String(n);
+      document.querySelector<HTMLElement>('.js-bar')!.style.width = `${Math.round((n / chips.length) * 100)}%`;
+    };
+    paint();
+
+    document.querySelectorAll<HTMLElement>('.course-lesson').forEach((root) => {
+      const lessonId = root.dataset.lesson!;
+
+      // Flashcards: tap to flip.
+      root.querySelectorAll<HTMLButtonElement>('.flashcard').forEach((card) => {
+        card.addEventListener('click', () => {
+          const flipped = card.classList.toggle('is-flipped');
+          card.setAttribute('aria-pressed', String(flipped));
+        });
+      });
+
+      // Quiz: instant feedback, score when every question is answered.
+      const questions = [...root.querySelectorAll<HTMLFieldSetElement>('.quiz-q')];
+      const result = root.querySelector<HTMLElement>('.quiz-result')!;
+      const scoreEl = root.querySelector<HTMLElement>('.js-score')!;
+      const markDone = () => {
+        try {
+          const done: string[] = JSON.parse(localStorage.getItem('ti-darija-done') || '[]');
+          if (!done.includes(lessonId)) localStorage.setItem('ti-darija-done', JSON.stringify([...done, lessonId]));
+        } catch { /* storage unavailable: progress just isn't saved */ }
+        done.add(lessonId);
+        paint();
+      };
+      const update = () => {
+        const answered = questions.filter((q) => q.dataset.picked);
+        if (answered.length < questions.length) return;
+        const right = questions.filter((q) => q.dataset.picked === q.dataset.answer).length;
+        result.hidden = false;
+        if (right === questions.length) {
+          scoreEl.textContent = `🎉 ${right}/${questions.length}. Mzyan bzaf! Lesson complete.`;
+          markDone();
+        } else {
+          scoreEl.textContent = `${right}/${questions.length}. Get them all right to complete the lesson.`;
+        }
+      };
+      questions.forEach((q) => {
+        q.querySelectorAll<HTMLInputElement>('input').forEach((input) => {
+          input.addEventListener('change', () => {
+            q.dataset.picked = input.value;
+            const ok = input.value === q.dataset.answer;
+            q.classList.toggle('is-right', ok);
+            q.classList.toggle('is-wrong', !ok);
+            q.querySelector('.quiz-feedback')!.textContent = ok ? '✓ Correct' : `✗ It's "${q.dataset.answer}"`;
+            update();
+          });
+        });
+      });
+      root.querySelector('.js-retry')?.addEventListener('click', () => {
+        questions.forEach((q) => {
+          delete q.dataset.picked;
+          q.classList.remove('is-right', 'is-wrong');
+          q.querySelectorAll<HTMLInputElement>('input').forEach((i) => (i.checked = false));
+          q.querySelector('.quiz-feedback')!.textContent = '';
+        });
+        result.hidden = true;
+        questions[0]?.querySelector('input')?.focus();
+      });
     });
-    const n = done.filter((id) => document.querySelector(`[data-lesson="${id}"]`)).length;
-    const doneEl = document.querySelector('.js-done');
-    if (doneEl) doneEl.textContent = String(n);
-    const bar = document.querySelector<HTMLElement>('.js-bar');
-    if (bar) bar.style.width = `${Math.round((n / (total || count || 1)) * 100)}%`;
   </script>
 </Base>

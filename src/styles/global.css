@@ -292,3 +292,12 @@ a.strip-item:hover img { transform: scale(1.05); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Learn Darija on one page */
+.course-chips { padding: 4px 0; flex-wrap: wrap; overflow: visible; }
+.course-chips .chip { color: var(--ink); text-decoration: none; }
+.course-chips .chip.is-done { background: #2f6b4f; border-color: #2f6b4f; color: #fff; }
+.course-lesson { padding: 28px 0 12px; border-top: 1px solid var(--line); scroll-margin-top: 90px; }
+.course-lesson h2 { display: flex; align-items: center; gap: 12px; margin: 0 0 4px; }
+.course-quiz { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 4px 18px; margin: 16px 0; }
+.course-quiz summary { cursor: pointer; font-weight: 700; padding: 12px 0; }
